@@ -1,0 +1,16 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "node",
+			"request": "launch",
+			"name": "Launch Program",
+			"program": "${workspaceFolder}/app.js", 
+			"args": [],
+			"skipFiles": [
+				"<node_internals>/**",
+				"node_modules/**"
+			] // Skip node internals during debugging
+		}
+	]
+}

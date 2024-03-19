@@ -1,0 +1,97 @@
+[
+	{
+		"lang": "zh-Hans",
+		"label": "中文（简体）",
+		"name": "Chinese (Simplified)"
+	},
+	{
+		"lang": "ja",
+		"label": "日本語",
+		"name": "Japanese"
+	},
+	{
+		"lang": "es",
+		"label": "Español",
+		"name": "Spanish"
+	},
+	{
+		"lang": "ru",
+		"label": "Русский",
+		"name": "Russian"
+	},
+	{
+		"lang": "pt",
+		"label": "Português (Brasil)",
+		"name": "Portuguese (Brazil)"
+	},
+	{
+		"lang": "fr",
+		"label": "Français",
+		"name": "French"
+	},
+	{
+		"lang": "ko",
+		"label": "한국어",
+		"name": "Korean"
+	},
+	{
+		"lang": "de",
+		"label": "Deutsch",
+		"name": "German"
+	},
+	{
+		"lang": "zh-Hant",
+		"label": "中文（繁體）",
+		"name": "Chinese (Traditional)"
+	},
+	{
+		"lang": "it",
+		"label": "Italiano",
+		"name": "Italian"
+	},
+	{
+		"lang": "pl",
+		"label": "Polski",
+		"name": "Polish"
+	},
+	{
+		"lang": "hu",
+		"label": "Magyar",
+		"name": "Hungarian"
+	},
+	{
+		"lang": "cs",
+		"label": "Čeština",
+		"name": "Czech"
+	},
+	{
+		"lang": "bg",
+		"label": "Български",
+		"name": "Bulgarian"
+	},
+	{
+		"lang": "tr",
+		"label": "Türkçe",
+		"name": "Turkish"
+	},
+	{
+		"lang": "my",
+		"label": "မြန်မာနိုင်ငံ",
+		"name": "Myanmar"
+	},
+	{
+		"lang": "ca",
+		"label": "Català",
+		"name": "Catalan"
+	},
+	{
+		"lang": "lt",
+		"label": "Lietuvių",
+		"name": "Lithuanian"
+	},
+	{
+		"lang": "hy",
+		"label": "Հայերեն",
+		"name": "Armenian"
+	}
+]

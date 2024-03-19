@@ -1,0 +1,25 @@
+{
+  "name": "vsc-print.wiki",
+  "version": "1.0.0",
+  "description": "Manages translation of vsc-print wiki",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "dunno"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PDConSec/vsc-print.wiki.git"
+  },
+  "author": "Peter Wone",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PDConSec/vsc-print.wiki/issues"
+  },
+  "homepage": "https://github.com/PDConSec/vsc-print.wiki#readme",
+  "dependencies": {
+    "jsonc-parser": "^3.2.1",
+    "marked": "^12.0.1",
+    "octokit": "^3.1.2"
+  }
+}
