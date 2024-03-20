@@ -1,5 +1,5 @@
 <ul>
-<li style="list-style-type: none; padding: 0; margin: 0;"><a href="English">English</a></li>
+<li><a href="English">English</a></li>
 <li><a href="中文（简体）">中文（简体）</a></li>
 <li><a href="日本語">日本語</a></li>
 <li><a href="Español">Español</a></li>
