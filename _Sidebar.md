@@ -1,3 +1,10 @@
+<style>
+	li {
+		list-style-type: none; /* Remove bullets */
+		padding: 0; /* Remove padding */
+		margin: 0; /* Remove margins */
+	}
+</style>
 <ul>
 <li><a href="English">English</a></li>
 <li><a href="中文（简体）">中文（简体）</a></li>
