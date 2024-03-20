@@ -6,7 +6,8 @@
 			"request": "launch",
 			"name": "Launch Program",
 			"program": "${workspaceFolder}/app.js", 
-			"args": [],
+			"cwd": "${workspaceFolder}",
+			"args": ["./English.md"],
 			"skipFiles": [
 				"<node_internals>/**",
 				"node_modules/**"

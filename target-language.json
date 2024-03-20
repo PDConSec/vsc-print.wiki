@@ -1,96 +1,96 @@
 [
 	{
-		"lang": "zh-Hans",
+		"code": "zh-Hans",
 		"label": "中文（简体）",
 		"name": "Chinese (Simplified)"
 	},
 	{
-		"lang": "ja",
+		"code": "ja",
 		"label": "日本語",
 		"name": "Japanese"
 	},
 	{
-		"lang": "es",
+		"code": "es",
 		"label": "Español",
 		"name": "Spanish"
 	},
 	{
-		"lang": "ru",
+		"code": "ru",
 		"label": "Русский",
 		"name": "Russian"
 	},
 	{
-		"lang": "pt",
+		"code": "pt",
 		"label": "Português (Brasil)",
 		"name": "Portuguese (Brazil)"
 	},
 	{
-		"lang": "fr",
+		"code": "fr",
 		"label": "Français",
 		"name": "French"
 	},
 	{
-		"lang": "ko",
+		"code": "ko",
 		"label": "한국어",
 		"name": "Korean"
 	},
 	{
-		"lang": "de",
+		"code": "de",
 		"label": "Deutsch",
 		"name": "German"
 	},
 	{
-		"lang": "zh-Hant",
+		"code": "zh-Hant",
 		"label": "中文（繁體）",
 		"name": "Chinese (Traditional)"
 	},
 	{
-		"lang": "it",
+		"code": "it",
 		"label": "Italiano",
 		"name": "Italian"
 	},
 	{
-		"lang": "pl",
+		"code": "pl",
 		"label": "Polski",
 		"name": "Polish"
 	},
 	{
-		"lang": "hu",
+		"code": "hu",
 		"label": "Magyar",
 		"name": "Hungarian"
 	},
 	{
-		"lang": "cs",
+		"code": "cs",
 		"label": "Čeština",
 		"name": "Czech"
 	},
 	{
-		"lang": "bg",
+		"code": "bg",
 		"label": "Български",
 		"name": "Bulgarian"
 	},
 	{
-		"lang": "tr",
+		"code": "tr",
 		"label": "Türkçe",
 		"name": "Turkish"
 	},
 	{
-		"lang": "my",
+		"code": "my",
 		"label": "မြန်မာနိုင်ငံ",
 		"name": "Myanmar"
 	},
 	{
-		"lang": "ca",
+		"code": "ca",
 		"label": "Català",
 		"name": "Catalan"
 	},
 	{
-		"lang": "lt",
+		"code": "lt",
 		"label": "Lietuvių",
 		"name": "Lithuanian"
 	},
 	{
-		"lang": "hy",
+		"code": "hy",
 		"label": "Հայերեն",
 		"name": "Armenian"
 	}
