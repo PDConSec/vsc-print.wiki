@@ -5,9 +5,14 @@
 			"type": "node",
 			"request": "launch",
 			"name": "Launch Program",
-			"program": "${workspaceFolder}/app.js", 
+			"program": "${workspaceFolder}/app.js",
 			"cwd": "${workspaceFolder}",
-			"args": ["./English.md"],
+			"args": [
+				"./English.md",
+				"--test",
+				"--flush",
+				"--suppress-cache-update"
+			],
 			"skipFiles": [
 				"<node_internals>/**",
 				"node_modules/**"

@@ -1,5 +1,10 @@
 [
 	{
+		"code": "en-GB",
+		"label": "English",
+		"name": "English"
+	},
+	{
 		"code": "zh-Hans",
 		"label": "中文（简体）",
 		"name": "Chinese (Simplified)"

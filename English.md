@@ -1,6 +1,7 @@
 1. [General use](#1)
 2. [Customising your setup](#2)
 3. [Markdown](#3)
+	1. subitem
 4. [Printing other formats rendered](#4)
 5. [Troubleshooting](#5)
 
