@@ -55,12 +55,12 @@ targetLanguages.forEach(language => doc[language.code] = "");
 await doDoc(doc["source"]);
 
 targetLanguages.forEach(async language => {
-	let filePath = test ? "test.md" : `${language.label}.md`;
+	let filePath = test ? "out/test.md" : `out/${language.label}.md`;
 	await fsPromises.writeFile(filePath, unescapeText(doc[language.code]));
 });
 
 const sidebar = '<ul>\n' + targetLanguages.map(tl => `<li><a href="${tl.label}">${tl.label}</a></li>`).join("\n") + "\n</ul>\n";
-await fsPromises.writeFile("_Sidebar.md", sidebar);
+await fsPromises.writeFile("out/_Sidebar.md", sidebar);
 
 if (updateTranslationCache) await fsPromises.writeFile("translation-cache.json", JSON.stringify(translationCache, undefined, 2));
 
@@ -123,7 +123,7 @@ async function doListItem(listItem, list) {
 				break;
 			case "list":
 				token.nestingLevel = list.nestingLevel + 1;
-				doList(token);
+				await doList(token);
 				break;
 			default:
 				console.log(`unhandled list child element type "${list.type}"`);

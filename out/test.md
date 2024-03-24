@@ -17,15 +17,15 @@ There are a couple of ways you can print.
 - You can print one or more filse directly from the file explorer panel, by context menu on a folder, file or multi-selection of files.
 - Files can be titled with their filepath. The title does not appear in the document but may be used in headers by some browsers.
 	- You can choose from the following formats. 
-- Files can have their filepath appear as a heading at the start of the document.
 		- No path
-	- A setting determines whether to use relative or absolute file paths.
-- A setting determines whether a file path heading appears at the start of individually printed files.
 		- Abbreviated (like `D:\...\containing-folder\file.ext`)
-	- Non-workspace files always use absolute.
-- Exclusion lists apply to both folder and file selections. The purpose of these is to ignore unprintable binary files.
 		- Workspace relative
+- Files can have their filepath appear as a heading at the start of the document.
+	- A setting determines whether to use relative or absolute file paths.
+	- Non-workspace files always use absolute.
 	- Absolute paths are converted to tilde paths when they are inside the user&#39;s home directory.
+- A setting determines whether a file path heading appears at the start of individually printed files.
+- Exclusion lists apply to both folder and file selections. The purpose of these is to ignore unprintable binary files.
 
 
 Markdown documents can be rendered and styled. This is detailed in the Markdown section.
@@ -108,9 +108,9 @@ If you print the active document and there is a multi-line selection, only the s
 
 Typeface is determined by VS Code editor settings. If you see Fira Code on screen, that&#39;s what will be printed. 
 
-The ESC_EM_OPEN size ESC_EM_CLOSE of printed text is a Print setting because the size that works best on screen may not be the size that works best on paper. 
+The _size_ of printed text is a Print setting because the size that works best on screen may not be the size that works best on paper. 
 
-If you&#39;re wondering why we call it a typeface and not a font, it&#39;s because a font is a particular typeface in a specific size and treatment. &quot;12pt Times italic&quot; is a font. &quot;Times&quot; is a typeface. It does not help that the Windows Font Picker (which ESC_EM_OPEN does ESC_EM_CLOSE pick a font, you have to specify typeface, size and treatment) mislabels the typeface as &quot;Font&quot;.
+If you&#39;re wondering why we call it a typeface and not a font, it&#39;s because a font is a particular typeface in a specific size and treatment. &quot;12pt Times italic&quot; is a font. &quot;Times&quot; is a typeface. It does not help that the Windows Font Picker (which _does_ pick a font, you have to specify typeface, size and treatment) mislabels the typeface as &quot;Font&quot;.
 
 ## Printing Markdown
 
@@ -259,7 +259,7 @@ The following are known to work well.- Brave
 
 To use Print with a remote host, you must install it **on the remote host**. 
 
-To get the benefit of a Markdown extension when printing a document from a remote host, the Markdown extension must be built with an `extensionKind` of `workspace` ESC_EM_OPEN and ESC_EM_CLOSE it must be installed to the remote host. 
+To get the benefit of a Markdown extension when printing a document from a remote host, the Markdown extension must be built with an `extensionKind` of `workspace` _and_ it must be installed to the remote host. 
 
 Most such extensions are not built for `workspace`. They can be trivially fixed by modifying their `package.json`. Unfortunately this manual patch is likely to be lost whenever the extension is updated, so you should raise an issue with the author of extensions you patch.
 
@@ -279,7 +279,7 @@ Some Chrome plugins interfere with print job styling. While it is possible to su
 
 ## Reporting a problem
 
-If you ESC_EM_OPEN still ESC_EM_CLOSE can&#39;t get Print to work, [raise an issue on the repository](https://github.com/PDConSec/vsc-print/issues). We&#39;ll try to help you.
+If you _still_ can&#39;t get Print to work, [raise an issue on the repository](https://github.com/PDConSec/vsc-print/issues). We&#39;ll try to help you.
 
 We may ask you to crank up your logging level, reproduce the problem and then send us the log.
 

@@ -9,9 +9,7 @@
 			"cwd": "${workspaceFolder}",
 			"args": [
 				"./English.md",
-				"--test",
-				"--flush",
-				"--suppress-cache-update"
+				"--flush"
 			],
 			"skipFiles": [
 				"<node_internals>/**",
