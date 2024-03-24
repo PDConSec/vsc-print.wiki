@@ -1,8 +1,9 @@
-1. [Obecné použití] (#1)
-2. [Přizpůsobení nastavení] (#2)
-3. [Snížení ceny] (#3)
-4. [Tisk ostatních vykreslených formátů] (#4)
-5. [Odstraňování problémů] (#5)
+1. [Obecné použití](#1)
+2. [Přizpůsobení nastavení](#2)
+3. [Markdown](#3)
+	1. Podpoložku
+4. [Tisk jiných formátů vykreslených](#4)
+5. [Odstraňování problémů](#5)
 
 
 <a name="1"></a>
@@ -11,20 +12,20 @@
 
 Existuje několik způsobů, jak můžete tisknout.
 
-* Aktivní dokument můžete vytisknout pomocí ikony nebo kontextové nabídky.
-* Výběr můžete vytisknout z aktivního dokumentu, pomocí ikony nebo kontextové nabídky.
-* Jednu nebo více filse můžete vytisknout přímo z panelu průzkumníka souborů, pomocí kontextové nabídky na složku, soubor nebo vícenásobný výběr souborů.
-* Soubory mohou být pojmenovány s jejich cestou k souboru. Název se v dokumentu nezobrazuje, ale některé prohlížeče jej mohou používat v záhlavích.
-  - Můžete si vybrat z následujících formátů. 
-      - Žádná cesta
-      - Zkrácené (například 'D:\...\containing-folder\file.ext')
-      - Relativní pracovní prostor 
-* Cesta k souborům se může zobrazit jako nadpis na začátku dokumentu.
-  - Nastavení určuje, zda se mají používat relativní nebo absolutní cesty k souborům.
-  - Soubory mimo pracovní prostor vždy používají absolute.
-  - Absolutní cesty se převedou na cesty vlnovky, pokud jsou v domovském adresáři uživatele.
-* Nastavení určuje, zda se na začátku jednotlivě tištěných souborů zobrazí záhlaví cesty k souboru.
-* Seznamy vyloučení se vztahují na výběry složek i souborů. Účelem je ignorovat netisknutelné binární soubory.
+- Aktivní dokument můžete vytisknout pomocí ikony nebo kontextové nabídky.
+- Výběr můžete vytisknout z aktivního dokumentu, pomocí ikony nebo kontextové nabídky.
+- Jednu nebo více filse můžete vytisknout přímo z panelu průzkumníka souborů, pomocí kontextové nabídky na složku, soubor nebo vícenásobný výběr souborů.
+- Soubory mohou být pojmenovány s jejich cestou k souboru. Název se v dokumentu nezobrazuje, ale některé prohlížeče jej mohou používat v záhlavích.
+	- Můžete si vybrat z následujících formátů. 
+		- Žádná cesta
+		- Zkrácené (například `D:\...\containing-folder\file.ext`)
+		- Relativní pracovní prostor
+- Cesta k souborům se může zobrazit jako nadpis na začátku dokumentu.
+	- Nastavení určuje, zda se mají použít relativní nebo absolutní cesty k souborům.
+	- Soubory mimo pracovní prostor vždy používají absolute.
+	- Absolutní cesty jsou převedeny na cesty vlnovky, pokud jsou v domovském adresáři uživatele.
+- Nastavení určuje, zda se na začátku jednotlivě tištěných souborů zobrazí záhlaví cesty k souboru.
+- Seznamy vyloučení se vztahují na výběry složek i souborů. Účelem je ignorovat netisknutelné binární soubory.
 
 
 Dokumenty Markdownu je možné vykreslit a stylizovat. To je podrobně popsáno v části Markdown.
@@ -35,17 +36,17 @@ Chcete-li vytisknout aktivní dokument, stačí kliknout na ikonu tiskárny napr
 
 ## Tisk výběru v aktivním dokumentu
 
-Vyberte víceřádkový blok textu v aktivním dokumentu. Poté buď klikněte na ikonu tiskárny napravo od karet dokumentu, nebo klikněte pravým tlačítkem myši na výběr a vyberte `Tisknout` z kontextové nabídky. Když se zobrazí kontextová nabídka, `Tisknout` se zobrazí nahoře (nebo v blízkosti) nahoře, dole nebo nikde v závislosti na nastavení `Tisk: Pozice položky kontextové nabídky editoru` .
+Vyberte víceřádkový blok textu v aktivním dokumentu. Poté buď klikněte na ikonu tiskárny napravo od karet dokumentu, nebo klikněte pravým tlačítkem myši na výběr a z kontextové nabídky vyberte `Tisk`. Když se zobrazí kontextová nabídka, zobrazí se `Tisk` nahoře, dole nebo nikde (nebo v jeho blízkosti) v závislosti na nastavení `Tisk: Pozice položky kontextové nabídky editoru` .
 
-Čísla řádků ve výtisku jsou zarovnána s čísly řádků v editoru, ať už jsou viditelná nebo ne. Pokud tedy diskutujete o řádku kódu s číslem 1145 v revizi kódu a otevřete soubor, abyste jej změnili, zadejte `Ctrl+G` a pak 1145 `[Enter]` umístí kurzor přímo na řádek příslušného kódu.
+Čísla řádků ve výtisku jsou zarovnána s čísly řádků v editoru, ať už jsou viditelná nebo ne. Pokud tedy diskutujete o řádku kódu s číslem 1145 v revizi kódu a otevřete soubor, abyste jej změnili, zadejte `Ctrl+G` a poté 1145 `[Enter]` umístí kurzor přímo na příslušný řádek kódu.
 
 ## Tisk souboru bez jeho otevření
 
-Chcete-li vytisknout jiný než aktivní dokument, najděte jej v podokně PRŮZKUMNÍK a klikněte na něj pravým tlačítkem. V kontextové nabídce souboru `Tisknout` se vždy zobrazí v horní části nabídky nebo v její blízkosti. Tím se vytiskne celý soubor.
+Chcete-li vytisknout jiný než aktivní dokument, najděte jej v podokně PRŮZKUMNÍK a klikněte na něj pravým tlačítkem. V kontextové nabídce souboru `možnost Tisk` vždy zobrazí v horní části nabídky nebo v její blízkosti. Tím se vytiskne celý soubor.
 
 ## Vytiskněte všechny soubory ve složce
 
-Stisknete-li tlačítko `Formule F1` a typ `Vytisknout složku` Zjistíte, že můžete vytisknout všechny tisknutelné soubory ve složce, která obsahuje aktivní dokument. Vytvoří se jedna tisková úloha, ve které jsou všechny soubory odděleny nadpisy s jejich názvy.
+Pokud stisknete `F1` a zadáte `vytisknout složku` zjistíte, že můžete vytisknout všechny tisknutelné soubory ve složce, která obsahuje aktivní dokument. Vytvoří se jedna tisková úloha, ve které jsou všechny soubory odděleny nadpisy s jejich názvy.
 
 <a name="2"></a>
 
@@ -55,43 +56,43 @@ Většina těchto nastavení přizpůsobuje uživatelské prostředí (ikona, um
 
 Tady je seznam dostupných názvů nastavení tak, jak se zobrazují v konfiguračním souboru.
 
-* 'print.alternateBrowser' : povolení/zakázání alternativního prohlížeče
-* 'print.browserPath' : cesta k webovému prohlížeči
-* 'print.colourScheme' : šablona stylů použitá pro syntaxi barvení
-* 'print.editorContextMenuItemPosition' : pozice "Tisk" v kontextové nabídce editoru
-* 'print.editorTitleMenuButton' : zobrazí tlačítko tisku v nabídce titulku editoru
-* 'print.fontSize' : velikost písma (možnosti od 6 do 13 bodů)
-* 'print.formatMarkdown' : vykresluje Markdown jako stylovaný HTML při tisku
-* 'print.lineNumbers' : zapnuto, vypnuto nebo zděděno (z editoru)
-* 'print.lineSpacing' : jednoduché, jeden a půl řádku nebo dvojité řádkování
-* 'print.printAndClose' : po tisku zavřete prohlížeč
-* 'print.folder.include': vzor pro soubory, které se mají zahrnout. Prázdný odpovídá všemu.
-* 'print.folder.exclude': vzory, které se mají vyloučit
-* 'print.folder.maxFiles': maximální počet souborů, pro které se vykresluje obsah při tisku složky
-* 'print.folder.maxLines': soubory obsahující více řádků, než je tato prahová hodnota, budou ignorovány
-* 'print.logLevel': řídí úroveň podrobností vstupujících do souboru protokolu
-* 'print.filepathAsDocumentHeading': řídí použití cesty k souboru jako nadpisu na začátku dokumentu.
-* 'print.filepathAsDocumentTitle': řídí použití cesty k souboru jako názvu dokumentu (používá se v některých prohlížečích v záhlaví stránky)
-* print.filepathHeadingForJednotlivě vytištěné dokumenty: určuje, zda se záhlaví cesty k souboru zobrazí na začátku jednotlivě tištěných dokumentů
+- `print.alternateBrowser` : povolení/zakázání alternativního prohlížeče
+- `print.browserPath` : cesta k webovému prohlížeči
+- `print.colourScheme` : šablona stylů používaná pro syntaxi barvení
+- `print.editorContextMenuItemPosition`: pozice ESC_CODESPAN_OPEN ESC_CODESPAN_CLOSE tisku v kontextové nabídce editoru
+- `print.editorTitleMenuButton` : Zobrazit tlačítko tisku v nabídce titulků editoru
+- `print.fontSize` : velikost písma (možnosti od 6 do 13 bodů)
+- `print.formatMarkdown`: vykreslit Markdown jako HTML se stylem při tisku
+- `print.lineNumbers` : zapnuto, vypnuto nebo zdědit (z editoru)
+- `print.lineSpacing` : jednoduché, jeden a půl řádku nebo dvojité řádkování
+- `print.printAndClose` : Po tisku zavřete prohlížeč
+- `print.folder.include`: vzor pro soubory, které se mají zahrnout. Prázdný odpovídá všemu.
+- `print.folder.exclude`: vzorky, které se mají vyloučit
+- `print.folder.maxFiles`: maximální počet souborů, pro které se při tisku složky vykreslí obsah
+- `print.folder.maxLines`: soubory obsahující více řádků, než je tato prahová hodnota, budou ignorovány
+- `print.logLevel`: Určuje úroveň podrobností vstupujících do souboru protokolu
+- `print.filepathAsDocumentHeading`: řídí použití cesty k souboru jako nadpisu na začátku dokumentu.
+- `print.filepathAsDocumentTitle`: řídí použití cesty k souboru jako názvu dokumentu (používá se v některých prohlížečích v záhlaví stránky)
+- `print.filepathHeadingForIndividuálněPrintedDocuments`: Určuje, zda se záhlaví cesty k souboru zobrazí na začátku jednotlivě tištěných dokumentů
 
 
 ## Přizpůsobení uživatelského rozhraní
 
-Můžete určit, zda se ikona tisku zobrazí na panelu nástrojů při fokusu podokna editoru. Toto nastavení je označeno štítkem `Tlačítko nabídky titulku editoru`.
+Můžete určit, zda se ikona tisku zobrazí na panelu nástrojů při fokusu podokna editoru. Toto nastavení je označeno `Editor Title Menu Button`.
 
-Můžete ovládat, zda se položka nabídky &quot;Tisk&quot; zobrazí nahoře, dole nebo nikde v kontextových nabídkách, pomocí tlačítka `Pozice položky kontextové nabídky editoru` nastavení.
+Pomocí nastavení Pozice ESC_CODESPAN_CLOSE položky kontextové nabídky editoru ESC_CODESPAN_OPEN můžete určit, zda se položka nabídky &quot;Tisk&quot; zobrazí nahoře, dole nebo nikde v kontextových nabídkách.
 
-Když `Tisk a zavření` zaškrtnuto, tisk něčeho automaticky otevře dialogové okno Tisk prohlížeče a poté se prohlížeč automaticky zavře po tisku nebo zrušení. Vypnutím této možnosti se otevře prohlížeč s vykresleným dokumentem připraveným ke kontrole. Pokud poté ručně otevřete dialogové okno Tisk, jeho vytištěním nebo zrušením se prohlížeč nezavře.
+Je-li zaškrtnuto nastavení `Tisk a zavření`, při tisku položky se automaticky otevře dialogové okno Tisk v prohlížeči a po vytištění nebo zrušení se prohlížeč automaticky zavře. Vypnutím této možnosti se otevře prohlížeč s vykresleným dokumentem připraveným ke kontrole. Pokud poté ručně otevřete dialogové okno Tisk, jeho vytištěním nebo zrušením se prohlížeč nezavře.
 
 ## Použití konkrétního prohlížeče k tisku
 
-**V době vydání této verze problémy se směrováním příkazů způsobovaly, že se tisk ze vzdálených pracovních prostorů vracel k použití výchozí tiskárny. Plný provoz bude obnoven co nejdříve.**
+**V době vydání této verze způsobovaly problémy se směrováním příkazů způsobování, že se tisk ze vzdálených pracovních prostorů vracel k výchozí tiskárně. Plný provoz bude obnoven co nejdříve.**
 
 Ve výchozím nastavení bude tisk používat výchozí prohlížeč. Tisk však funguje nejlépe s prohlížečem odvozeným od Chromia a nemusí být možné nebo žádoucí změnit výchozí prohlížeč. 
 
 Chcete-li tisknout pomocí prohlížeče, který není vaším výchozím prohlížečem, můžete zadat cestu k alternativnímu prohlížeči a je zde také zaškrtávací políčko, které vám umožní tuto funkci zapnout a vypnout, aniž byste ztratili cestu.
 
-Tato nastavení jsou označena `Cesta prohlížeče` a `Alternativní prohlížeč` v pořadí.
+Tato nastavení jsou označena `Cesta prohlížeče` a `Alternativní` prohlížeče.
 
 Cesta k alternativnímu prohlížeči je ve Windows automaticky uvozovkována a na platformách založených na Unixu jsou mezery uvozeny řídicími znaky. Bohužel to není kompatibilní se zadáváním parametrů příkazového řádku.
 
@@ -99,7 +100,7 @@ Pokud potřebujete zadat možnosti příkazového řádku, vytvořte dávkový s
 
 ## Tisk zdrojového kódu
 
-Pomocí tlačítka `Barevná škála` můžete určit barevné schéma, které se použije pro barevné zvýraznění syntaxe. Možnosti jsou omezeny na světlé motivy, protože tiskárny používají bílý papír. 
+Pomocí nastavení ESC_CODESPAN_CLOSE barevného schématu ESC_CODESPAN_OPEN můžete určit barevné schéma, které se použije pro barevné zvýraznění syntaxe. Možnosti jsou omezeny na světlé motivy, protože tiskárny používají bílý papír. 
 
 Pokud tisknete aktivní dokument a existuje víceřádkový výběr, vytiskne se pouze výběr.
 
@@ -107,13 +108,13 @@ Pokud tisknete aktivní dokument a existuje víceřádkový výběr, vytiskne se
 
 Řez písma je určen nastavením editoru VS Code. Pokud na obrazovce uvidíte Fira Code, vytiskne se to. 
 
-Ten _velikost_ tištěného textu je nastavení Tisk, protože velikost, která nejlépe funguje na obrazovce, nemusí být velikost, která nejlépe funguje na papíře. 
+_velikost_ tištěného textu je nastavení Tisk, protože velikost, která nejlépe funguje na obrazovce, nemusí být velikost, která nejlépe funguje na papíře. 
 
-Pokud se ptáte, proč tomu říkáme řez písma a ne písmo, je to proto, že písmo je konkrétní řez písma v určité velikosti a zpracování. &quot;12pt Times kurzíva&quot; je písmo. &quot;Times&quot; je typ písma. Nepomůže, že Windows Font Picker (který _dělá_ vyberte písmo, musíte zadat řez písma, velikost a úpravu) chybně označí řez písma jako &quot;Písmo&quot;.
+Pokud se ptáte, proč tomu říkáme řez písma a ne písmo, je to proto, že písmo je konkrétní řez písma v určité velikosti a zpracování. &quot;12pt Times kurzíva&quot; je písmo. &quot;Times&quot; je typ písma. Nepomáhá ani to, že Windows Font Picker (který ESC_EM_CLOSE ESC_EM_OPEN vybírá písmo, musíte zadat řez, velikost a zpracování) chybně označí řez písma jako &quot;Písmo&quot;.
 
 ## Snížení tiskového kódu
 
-Pravděpodobně chcete, aby se tiskové úlohy Markdownu vykreslovaly a stylizovaly, a toto je výchozí chování. Pokud si přejete vytisknout Markdown jako zdrojový kód, můžete zrušit zaškrtnutí tohoto nastavení `Tisk: Vykreslování Markdownu` .
+Pravděpodobně chcete, aby se tiskové úlohy Markdownu vykreslovaly a stylizovaly, a toto je výchozí chování. Pokud si přejete vytisknout Markdown jako zdrojový kód, můžete zrušit zaškrtnutí nastavení `Tisk: Vykreslit Markdown` .
 
 ### Barevná škála
 
@@ -127,8 +128,8 @@ Pro tisk zdrojového kódu jsou šablony stylů součástí balíčku a lze je v
 
 ### Použití souborů CSS na dokument Markdownu
 
-* Značku odkazu šablony stylů můžete vložit přímo do Markdownu. To je specifické pro daný dokument.  
-* K dispozici je nastavení s názvem 'markdown.styles'. Toto je seznam adres URL. Integrovaný náhled Markdownu i tisk budou tento seznam respektovat. Můžete použít absolutní adresy URL, relativní adresy URL pracovního prostoru nebo relativní adresy URL dokumentu, jak je znázorněno v následujícím příkladu.
+- Značku odkazu šablony stylů můžete vložit přímo do Markdownu. To je specifické pro daný dokument.  
+- K dispozici je nastavení s názvem `markdown.styles`. Toto je seznam adres URL. Integrovaný náhled Markdownu i tisk budou tento seznam respektovat. Můžete použít absolutní adresy URL, relativní adresy URL pracovního prostoru nebo relativní adresy URL dokumentu, jak je znázorněno v následujícím příkladu.
 
 
 ```json
@@ -143,10 +144,10 @@ Relativní adresy URL pracovního prostoru jsou nejlepším způsobem, jak sdíl
 
 ### Přidružení stylu k Markdownu
 
-Mapování z Markdownu na vygenerované HTML je samozřejmé. Tabulky se stanou `stůl`, `Th` a `Td` elementy. Nadpisy jsou `H1` k `H9`. Odstavce jsou `P` prvky, odrážky a čísla jsou `Ul` a `Ol` elementy. 
+Mapování z Markdownu na vygenerované HTML je samozřejmé. Tabulky se stanou `ESC_CODESPAN_CLOSE tabulky, ESC_CODESPAN_OPEN th` a `td` prvky. Nadpisy jsou `H1` až `ESC_CODESPAN_CLOSE H9. Odstavce jsou ESC_CODESPAN_OPEN P` prvky, odrážky a čísla jsou `ul` a `ol` prvky. 
 
 
-Nezapomeňte, že do Markdownu můžete vložit HTML, takže vám nic nebrání v použití `Div` nebo `rozpětí` pro použití třídy CSS na blok nebo běh Markdownu.
+Nezapomeňte, že do Markdownu můžete vložit HTML, takže vám nic nebrání použít `div` nebo `span` k použití třídy CSS na blok nebo běh Markdownu.
 
 ## Webový server
 
@@ -190,8 +191,8 @@ Rozšíření Markdownu bohužel nejsou obvykle nakonfigurovaná pro vzdálené 
 
 Pokud je vaše potřeba naléhavá, můžete si rozšíření opravit sami. 
 
-1. Rozšíření, kde jsou nainstalovaná na pracovní stanici, najdete v ~/.vscode/extensions (ve Windows nahraďte "%userprofile%" za "~")
-2. Upravte soubory package.json pro rozšíření Markdownu, která chcete použít na vzdálených hostitelích. Přidejte 'extensionKind' jako atribut kořenové úrovně. 
+1. Rozšíření, kde jsou na pracovní stanici nainstalována, najdete v `~/.vscode/extensions` (v systému Windows nahraďte `%userprofile%` za `~`)
+2. Upravte soubory `package.json` pro rozšíření Markdownu, která chcete použít na vzdálených hostitelích. Přidejte ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN extensionKind jako atribut kořenové úrovně. 
 3. Po úpravě všech rozšíření Markdownu restartujte VS Code.
 4. Nainstalujte rozšíření na vzdáleného hostitele a opravte rozšíření na vzdáleném hostiteli stejným způsobem.
 
@@ -220,15 +221,15 @@ V důsledku toho, pokud chcete vykreslený tisk pro konkrétní formát, pro kte
 
 ## Požadavky
 
-* Začněte tím, že se ujistíte, že můžete vytisknout webovou stránku z prohlížeče.
-* Uživatel, jako který VS Code běží, musí být schopen vytvořit naslouchající soket.
+- Začněte tím, že se ujistíte, že můžete vytisknout webovou stránku z prohlížeče.
+- Uživatel, jako který VS Code běží, musí být schopen vytvořit naslouchající soket.
 
 
 ## Potíže s prvním spuštěním
 
-* Zdá se, že se nic neděje – restartujte VS Code.
-* Prohlížeč se spustí, ale nenačte se žádná stránka – zkontrolujte síťová oprávnění.
-* Prohlížeč zobrazí chybovou zprávu o tom, že jste nenašli soubor CSS – nainstalovali jste soubor VSIX, který jsme nepřipravili. Získejte [oficiální balíček](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print) a zkuste to znovu.
+- Zdá se, že se nic neděje – restartujte VS Code.
+- Prohlížeč se spustí, ale nenačte se žádná stránka – zkontrolujte síťová oprávnění.
+- Prohlížeč zobrazí chybovou zprávu o tom, že jste nenašli soubor CSS – nainstalovali jste soubor VSIX, který jsme nepřipravili. Získejte oficiální balíček ESC_LINK_OPEN ESC_LINK_SPLIT aHR0cHM6Ly9tYXJrZXRwbGFjZS52aXN1YWxzdHVkaW8uY29tL2l0ZW1zP2l0ZW1OYW1lPXBkY29uc2VjLnZzY29kZS1wcmludA ESC_LINK_CLOSE a zkuste to znovu.
 
 
 Pokud je něco jiného špatně nebo máte nápad na zlepšení, zveme vás k zaznamenání problému v úložišti GitHub.
@@ -239,32 +240,32 @@ Použitý prohlížeč ovlivní vaše prostředí.
 
 ### Doporučeno pro tisk
 
-Nejlepších výsledků tisku dosáhnete, když si nainstalujete prohlížeč založený na Chromiu nebo Firefox. Pokud nechcete, aby to byl váš výchozí prohlížeč, využijte nastavení alternativního prohlížeče. **V době vydání této verze problémy se směrováním příkazů způsobovaly, že se tisk ze vzdálených pracovních prostorů vracel k použití výchozí tiskárny. Plný provoz bude obnoven co nejdříve.**
+Nejlepších výsledků tisku dosáhnete, když si nainstalujete prohlížeč založený na Chromiu nebo Firefox. Pokud nechcete, aby to byl váš výchozí prohlížeč, využijte nastavení alternativního prohlížeče. **V době vydání této verze způsobovaly problémy se směrováním příkazů způsobování, že se tisk ze vzdálených pracovních prostorů vracel k výchozí tiskárně. Plný provoz bude obnoven co nejdříve.**
 
-Je známo, že následující fungují dobře.* Statečný
-* Chrom
-* Chrom
-* Okraj
-* Prohlížeč Firefox
+Je známo, že následující fungují dobře.- Statečný
+- Chrom
+- Chrom
+- Okraj
+- Prohlížeč Firefox
 
 
 ### NEDOPORUČUJE se pro tisk
 
-* Edge Classic již není podporován.
-* Aplikace Internet Explorer není podporována.
+- Edge Classic již není podporován.
+- Aplikace Internet Explorer není podporována.
 
 
 ## Rozšíření Markdownu a vzdálená komunikace
 
-Chcete-li používat tisk se vzdáleným hostitelem, musíte jej nainstalovat **na vzdáleném hostiteli**. 
+Chcete-li používat tisk se vzdáleným hostitelem, musíte jej nainstalovat **na** vzdáleného hostitele. 
 
-Chcete-li získat výhodu rozšíření Markdownu při tisku dokumentu ze vzdáleného hostitele, musí být rozšíření Markdownu sestaveno s `extensionKind (Druh rozšíření)` z `pracovní plocha` _a_ Musí být nainstalován na vzdáleném hostiteli. 
+Pokud chcete získat výhodu rozšíření Markdownu při tisku dokumentu ze vzdáleného hostitele, musí být rozšíření Markdownu sestaveno s `extensionKind` ESC_CODESPAN_OPEN ESC_CODESPAN_CLOSE _pracovního prostoru a_ musí být nainstalované na vzdáleném hostiteli. 
 
-Většina takových rozšíření není vytvořena pro `pracovní plocha`. Mohou být triviálně opraveny úpravou jejich `package.json`. Bohužel, tato ruční oprava bude pravděpodobně ztracena při každé aktualizaci rozšíření, takže byste měli vznést problém s autorem rozšíření, která opravujete.
+Většina takových rozšíření není vytvořena pro `ESC_CODESPAN_CLOSE pracovního prostoru. Lze je triviálně opravit úpravou jejich ESC_CODESPAN_OPEN package.json`. Bohužel, tato ruční oprava bude pravděpodobně ztracena při každé aktualizaci rozšíření, takže byste měli vznést problém s autorem rozšíření, která opravujete.
 
 ## Alternativní prohlížeč
 
-**V době vydání této verze problémy se směrováním příkazů způsobovaly, že se tisk ze vzdálených pracovních prostorů vracel k použití výchozí tiskárny. Plný provoz bude obnoven co nejdříve.**
+**V době vydání této verze způsobovaly problémy se směrováním příkazů způsobování, že se tisk ze vzdálených pracovních prostorů vracel k výchozí tiskárně. Plný provoz bude obnoven co nejdříve.**
 
 V alternativní cestě prohlížeče nelze zadat možnosti příkazového řádku. V systému Windows automaticky umisťujeme cestu do uvozovek v případě mezer v názvech souborů nebo složek. Na jiných platformách jsou mezery automaticky uvozeny.
 
@@ -274,14 +275,14 @@ Automatické citace i uvozování mezer jsou nekompatibilní s použitím možno
 
 Chrome může zachovat výběr tiskárny, velikosti papíru a okrajů mezi tiskovými úlohami. Některé možnosti příkazového řádku prohlížeče Chrome způsobují hlášení chyb, i když tisk proběhne úspěšně. 
 
-Některé zásuvné moduly Chrome narušují styl tiskových úloh. I když je možné potlačit pluginy pomocí `--zakázat-pluginy` to nefunguje, pokud již existuje spuštěná instance Chromu. Ten `--inkognito` switch potlačí zásuvné moduly, když je spuštěná instance, ale má své vlastní problémy.
+Některé zásuvné moduly Chrome narušují styl tiskových úloh. I když je možné potlačit pluginy pomocí `--disable-plugins` nefunguje to, pokud již existuje spuštěná instance prohlížeče Chrome. Přepínač `--incognito` potlačí zásuvné moduly, pokud je spuštěna instance, ale má své vlastní problémy.
 
 ## Nahlášení problému
 
-Pokud vy _stále_ nedaří se mi zprovoznit tisk, [Upozornit na problém v úložišti](https://github.com/PDConSec/vsc-print/issues). Pokusíme se vám pomoci.
+Pokud _stále_ nedaří zprovoznit tisk, [upozornit na problém v úložišti](https://github.com/PDConSec/vsc-print/issues). Pokusíme se vám pomoci.
 
 Můžeme vás požádat, abyste zvýšili úroveň protokolování, reprodukovali problém a poté nám poslali protokol.
 
 ### Protokolování
 
-Nastavte úroveň protokolování pomocí `Tisk: Úroveň protokolu` nastavení. Výchozí hodnota je `chyba` (minimální protokolování), ale můžete to otočit až na `ladicí` který je velmi podrobný, nebo dokonce `pošetilý` který dokonce zaznamená volání do systému uvolňování paměti.
+Nastavte úroveň protokolování pomocí nastavení `Tisk: Úroveň protokolu`. Ve výchozím nastavení je `chybové` (minimální protokolování), ale můžete ho otočit až na `ladicí`, která je velmi podrobná, nebo dokonce `hloupá`, která bude dokonce protokolovat volání do systému uvolňování paměti.

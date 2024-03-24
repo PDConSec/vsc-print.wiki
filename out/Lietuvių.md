@@ -1,8 +1,9 @@
-1. [Bendras naudojimas] (#1)
-2. [Sąrankos tinkinimas] (#2)
-3. [Žymėjimas] (#3)
-4. [Kitų formatų generavimo spausdinimas] (#4)
-5. [Trikčių šalinimas] (#5)
+1. ESC_LINK_OPEN IzE ESC_LINK_CLOSE bendrojo naudojimo ESC_LINK_SPLIT
+2. [Sąrankos pritaikymas](#2)
+3. [Markdown](#3)
+	1. subitemas
+4. [Kitų formatų, pateiktų](#4), spausdinimas
+5. ESC_LINK_OPEN IzU ESC_LINK_CLOSE ESC_LINK_SPLIT trikčių šalinimas
 
 
 <a name="1"></a>
@@ -11,20 +12,20 @@
 
 Yra keletas būdų, kaip galite spausdinti.
 
-* Aktyvų dokumentą galite spausdinti pagal piktogramą arba kontekstinį meniu.
-* Galite spausdinti pasirinkimą iš aktyvaus dokumento, pagal piktogramą arba kontekstinį meniu.
-* Galite spausdinti vieną ar daugiau filse tiesiai iš failų naršyklės skydelio, pagal kontekstinį meniu aplanke, faile arba keliuose failų pasirinkimuose.
-* Failai gali būti pavadinti naudojant jų failų kelią. Pavadinimas nerodomas dokumente, tačiau kai kurios naršyklės gali jį naudoti antraštėse.
-  - Galite rinktis iš šių formatų. 
-      - Nėra kelio
-      - Sutrumpintas (pvz., "D:\...\containing-folder\file.ext")
-      - Darbo vietos santykinis 
-* Failų failas gali būti rodomas kaip antraštė dokumento pradžioje.
-  - Parametras nustato, ar naudoti santykinius, ar absoliučius failo kelius.
-  - Ne darbo srities failai visada naudoja absoliutų.
-  - Absoliutūs keliai konvertuojami į tilde kelius, kai jie yra vartotojo namų kataloge.
-* Parametras nustato, ar failo maršruto antraštė bus rodoma atskirai išspausdintų failų pradžioje.
-* Išimčių sąrašai taikomi tiek aplankų, tiek failų pasirinkimams. Jų tikslas yra ignoruoti nespausdinamus dvejetainius failus.
+- Aktyvų dokumentą galite spausdinti pagal piktogramą arba kontekstinį meniu.
+- Galite spausdinti pasirinkimą iš aktyvaus dokumento, pagal piktogramą arba kontekstinį meniu.
+- Galite spausdinti vieną ar daugiau filse tiesiai iš failų naršyklės skydelio, pagal kontekstinį meniu aplanke, faile arba keliuose failų pasirinkimuose.
+- Failai gali būti pavadinti naudojant jų failų kelią. Pavadinimas nerodomas dokumente, tačiau kai kurios naršyklės gali jį naudoti antraštėse.
+	- Galite pasirinkti iš šių formatų. 
+		- Nėra kelio
+		- Sutrumpintas (pvz., `D:\...\containing-folder\file.ext`)
+		- Darbo vietos santykinis
+- Failų failas gali būti rodomas kaip antraštė dokumento pradžioje.
+	- Parametras nustato, ar naudoti santykinius, ar absoliučius failo kelius.
+	- Ne darbo srities failai visada naudoja absoliutų.
+	- Absoliutūs keliai konvertuojami į tilde kelius, kai jie yra vartotojo namų kataloge.
+- Parametras nustato, ar failo maršruto antraštė bus rodoma atskirai išspausdintų failų pradžioje.
+- Išimčių sąrašai taikomi tiek aplankų, tiek failų pasirinkimams. Jų tikslas yra ignoruoti nespausdinamus dvejetainius failus.
 
 
 Markdown dokumentus galima atvaizduoti ir nustatyti jų stilių. Tai išsamiai aprašyta skyriuje "Markdown".
@@ -35,17 +36,17 @@ Norėdami spausdinti aktyvų dokumentą, tiesiog spustelėkite spausdintuvo pikt
 
 ## Aktyviame dokumente pažymėtos srities spausdinimas
 
-Aktyviame dokumente pažymėkite kelių eilučių teksto bloką. Tada spustelėkite spausdintuvo piktogramą, esančią dokumento skirtukų dešinėje, arba dešiniuoju pelės mygtuku spustelėkite pasirinkimą ir pasirinkite `Atspausti` iš kontekstinio meniu. Kai pasirodys kontekstinis meniu, `Atspausti` rodomas viršuje (arba šalia), apačioje arba niekur, atsižvelgiant į nustatymą `Spausdinti: redaktorius Kontekstinio meniu elemento padėtis` .
+Aktyviame dokumente pažymėkite kelių eilučių teksto bloką. Tada spustelėkite spausdintuvo piktogramą, esančią dokumento skirtukų dešinėje, arba dešiniuoju pelės mygtuku spustelėkite pasirinkimą ir kontekstiniame meniu pasirinkite `Spausdinti`. Kai pasirodys kontekstinis meniu, `Spausdinimo` pasirodo viršuje (arba šalia), apačioje arba niekur, atsižvelgiant į nustatymą `Spausdinti: redaktorius Kontekstinio meniu elemento padėtis` .
 
-Eilučių numeriai spaudinyje yra sulygiuoti su eilučių numeriais redaktoriuje, nesvarbu, ar jie matomi, ar ne. Taigi, jei kodo peržiūroje aptariate kodo eilutę, sunumeruotą 1145, ir atidarote failą, kad jį pakeistumėte, įveskite `Ctrl + G` ir tada 1145 m `[Įvesti]` užveskite žymeklį tiesiai ant atitinkamos kodo eilutės.
+Eilučių numeriai spaudinyje yra sulygiuoti su eilučių numeriais redaktoriuje, nesvarbu, ar jie matomi, ar ne. Taigi, jei kodo peržiūroje aptariate kodo eilutę, sunumeruotą 1145, ir atidarote failą, kad jį pakeistumėte, įvesdami `Ctrl+G`, tada 1145 `[Enter]` užveskite žymeklį tiesiai ant atitinkamos kodo eilutės.
 
 ## Failo spausdinimas jo neatidarius
 
-Norėdami spausdinti failą, išskyrus aktyvų dokumentą, raskite jį EXPLORER srityje ir spustelėkite jį dešiniuoju pelės mygtuku. Failo kontekstiniame meniu `Atspausti` visada rodomas meniu viršuje arba šalia jo. Taip išspausdinamas visas failas.
+Norėdami spausdinti failą, išskyrus aktyvų dokumentą, raskite jį EXPLORER srityje ir spustelėkite jį dešiniuoju pelės mygtuku. Failo kontekstiniame meniu `Spausdinti` visada rodomas meniu viršuje arba šalia jo. Taip išspausdinamas visas failas.
 
 ## Visų aplanke esančių failų spausdinimas
 
-Jei paspausite `F1` ir tipas `Spausdinti aplanką` Pamatysite, kad galite spausdinti visus spausdinamus failus aplanke, kuriame yra aktyvus dokumentas. Sukuriama viena spausdinimo užduotis, kai visi failai atskiriami antraštėmis, rodančiomis jų pavadinimus.
+Jei paspausite `F1` ir įvesite `spausdinimo aplanką` pamatysite, kad galite spausdinti visus spausdinamus failus, esančius aplanke, kuriame yra aktyvus dokumentas. Sukuriama viena spausdinimo užduotis, kai visi failai atskiriami antraštėmis, rodančiomis jų pavadinimus.
 
 <a name="2"></a>
 
@@ -55,33 +56,33 @@ Dauguma šių nustatymų pritaiko vartotojo patirtį (piktogramą, meniu vietą 
 
 Čia yra galimų nustatymų pavadinimų, rodomų konfigūracijos faile, sąrašas.
 
-* "print.alternateBrowser" : įjungti / išjungti alternatyvią naršyklę
-* "print.browserPath" : kelias į žiniatinklio naršyklę
-* "print.colourScheme" : stiliaus lentelė, naudojama sintaksei spalvinti.
-* "print.editorContextMenuItemPosition" : "Spausdinti" padėtis redaktoriaus kontekstiniame meniu
-* "print.editorTitleMenuButton": rodyti spausdinimo mygtuką redaktoriaus pavadinimo meniu
-* "print.fontSize" : šrifto dydis (parinktys nuo 6 iki 13 pt)
-* "print.formatMarkdown" : spausdindami pateikite Markdown kaip stiliaus HTML
-* 'print.lineNumbers' : įjungta, išjungta arba paveldėta (iš redaktoriaus)
-* "print.lineSpacing" : viengubas, pusantros eilutės arba dvigubas tarpas
-* "print.printAndClose" : po spausdinimo uždarykite naršyklę
-* "print.folder.include": failų, kuriuos reikia įtraukti, modelis. Tuščias atitinka viską.
-* "print.folder.exclude": modeliai, kuriuos reikia išskirti
-* "print.folder.maxFiles": didžiausias failų, kurių turinys pateikiamas spausdinant aplanką, skaičius
-* "print.folder.maxLines": failų, kuriuose yra daugiau eilučių nei šis slenkstis, bus nepaisoma
-* "print.logLevel": valdo žurnalo failo išsamumo lygį
-* "print.filepathAsDocumentHeading": valdo failo kelio kaip antraštės naudojimą dokumento pradžioje
-* "print.filepathAsDocumentTitle": valdo failo kelio naudojimą kaip dokumento pavadinimą (kai kurios naršyklės naudoja puslapio antraštėje)
-* "print.filepathHeadingForIndividuallyPrintedDocuments": valdo, ar failo kelio antraštė rodoma atskirai išspausdintų dokumentų pradžioje
+- `print.alternateBrowser` : įjungti / išjungti alternatyvią naršyklę
+- `print.browserPath` : kelias į žiniatinklio naršyklę
+- `print.colourScheme` : stiliaus lentelė, naudojama sintaksei spalvinti
+- `print.editorContextMenuItemPosition` : `Print` padėtis redaktoriaus kontekstiniame meniu
+- `print.editorTitleMenuButton` : rodyti spausdinimo mygtuką redaktoriaus pavadinimo meniu
+- `print.fontSize` : šrifto dydis (parinktys nuo 6 iki 13 pt)
+- `print.formatMarkdown` : spausdindami pateikite Markdown kaip stiliaus HTML
+- `print.lineNumbers` : įjungta, išjungta arba paveldėta (iš redaktoriaus)
+- `print.lineSpacing` : viengubas, pusantros eilutės arba dvigubas tarpas
+- `print.printAndUždaryti` : po spausdinimo uždarykite naršyklę
+- `print.folder.include`: įtrauktinų failų šablonas. Tuščias atitinka viską.
+- `print.folder.exclude`: modeliai, kuriuos reikia išskirti
+- `print.folder.maxFiles`: maksimalus failų, kurių turinys generuojamas spausdinant aplanką, skaičius
+- `print.folder.maxLines`: failai, kuriuose yra daugiau eilučių nei šis slenkstis, bus ignoruojami
+- `print.logLevel`: valdo žurnalo failo išsamumo lygį
+- `print.filepathAsDocumentHeading`: valdo failo kelio kaip antraštės naudojimą dokumento pradžioje
+- `print.filepathAsDocumentTitle`: valdo failo kelio naudojimą kaip dokumento pavadinimą (kai kurios naršyklės naudoja puslapio antraštėje)
+- `print.filepathHeadingForIndividuallyPrintedDocuments`: kontroliuoja, ar failo maršruto antraštė rodoma atskirai išspausdintų dokumentų pradžioje
 
 
 ## Vartotojo sąsajos tinkinimas
 
-Galite valdyti, ar spausdinimo piktograma bus rodoma įrankių juostoje, kai sufokusuosite redaktoriaus sritį. Šis nustatymas pažymėtas `Redaktoriaus pavadinimo meniu mygtukas`.
+Galite valdyti, ar spausdinimo piktograma bus rodoma įrankių juostoje, kai sufokusuosite redaktoriaus sritį. Šis parametras pažymėtas `redaktoriaus pavadinimo meniu mygtuko`.
 
-Galite valdyti, ar meniu elementas &quot;Spausdinti&quot; rodomas kontekstiniuose meniu viršuje, apačioje ar niekur, naudodami `Redaktoriaus kontekstinio meniu elemento padėtis` parametras.
+Galite valdyti, ar meniu elementas &quot;Spausdinti&quot; rodomas kontekstiniuose meniu viršuje, apačioje ar niekur, naudodami `redaktoriaus kontekstinio meniu elemento padėties` nustatymą.
 
-Kai `Spausdinimas ir uždarymas` nustatymas pažymėtas, ką nors išspausdinus bus automatiškai atidarytas naršyklės dialogo langas Spausdinimas ir automatiškai uždarius naršyklę po to, kai atspausdinsite arba atšauksite. Išjungus tai bus atidaryta naršyklė su pateiktu dokumentu, paruoštu patikrinimui. Jei tada rankiniu būdu atidarysite spausdinimo dialogo langą, jį išspausdinus arba atšaukus, naršyklė nebus uždaryta.
+Pažymėjus parametrą `Print and Close` ( uždaryti, ką nors išspausdinus bus automatiškai atidarytas naršyklės dialogo langas Spausdinimas ir automatiškai bus uždaryta naršyklė, kai išspausdinsite arba atšauksite. Išjungus tai bus atidaryta naršyklė su pateiktu dokumentu, paruoštu patikrinimui. Jei tada rankiniu būdu atidarysite spausdinimo dialogo langą, jį išspausdinus arba atšaukus, naršyklė nebus uždaryta.
 
 ## Tam tikros naršyklės naudojimas spausdinimui
 
@@ -91,7 +92,7 @@ Pagal numatytuosius nustatymus spausdinant bus naudojama numatytoji naršyklė. 
 
 Norėdami leisti spausdinti naudodami naršyklę, kuri nėra jūsų numatytoji naršyklė, galite nurodyti kelią į alternatyvią naršyklę, taip pat yra žymimasis laukelis, leidžiantis tai įjungti ir išjungti neprarandant kelio.
 
-Šie nustatymai yra pažymėti `Naršyklės kelias` ir `Alternatyvi naršyklė` Atitinkamai.
+Šie parametrai atitinkamai pažymėti `naršyklės kelio` ir `alternatyvios naršyklės`.
 
 Kelias į alternatyvią naršyklę automatiškai cituojamas sistemoje "Windows", o "Unix" pagrindu veikiančiose platformose tarpai išvengiami. Deja, tai nesuderinama su komandų eilutės parinkčių teikimu.
 
@@ -99,7 +100,7 @@ Jei jums reikia pateikti komandų eilutės parinktis, sukurkite paketinį failą
 
 ## Šaltinio kodo spausdinimas
 
-Naudojant `Spalvų gama` Nustatymas Galite nurodyti spalvų schemą, naudojamą sintaksės spalvinimui. Pasirinkimai apsiriboja šviesiomis temomis, nes spausdintuvai naudoja baltą popierių. 
+Naudodami `spalvų schemos` parametrą, galite nurodyti spalvų schemą, naudojamą sintaksės spalvinimui. Pasirinkimai apsiriboja šviesiomis temomis, nes spausdintuvai naudoja baltą popierių. 
 
 Jei spausdinate aktyvų dokumentą ir yra pažymėtos kelios eilutės, spausdinama tik pažymėta sritis.
 
@@ -107,13 +108,13 @@ Jei spausdinate aktyvų dokumentą ir yra pažymėtos kelios eilutės, spausdina
 
 Šriftą lemia VS kodo rengyklės nustatymai. Jei ekrane pamatysite "Fira Code", tai bus atspausdinta. 
 
-Nutarė _dydis_ spausdinto teksto yra spausdinimo parametras, nes ekrane geriausiai veikiantis dydis gali būti ne toks, koks geriausiai tinka popieriui. 
+Spausdinto teksto _dydis_ yra spausdinimo parametras, nes ekrane geriausiai veikiantis dydis gali būti ne toks, koks geriausiai tinka popieriui. 
 
-Jei jums įdomu, kodėl mes tai vadiname šriftu, o ne šriftu, taip yra todėl, kad šriftas yra tam tikro dydžio ir apdorojimo šriftas. &quot;12pt Times italic&quot; yra šriftas. &quot;Laikai&quot; yra šriftas. Nepadeda tai, kad "Windows" šriftų parinkiklis (kuris _daro_ pasirinkite šriftą, turite nurodyti šrifto išvaizdą, dydį ir apdorojimą) neteisingai pažymi šriftą kaip &quot;Šriftas&quot;.
+Jei jums įdomu, kodėl mes tai vadiname šriftu, o ne šriftu, taip yra todėl, kad šriftas yra tam tikro dydžio ir apdorojimo šriftas. &quot;12pt Times italic&quot; yra šriftas. &quot;Laikai&quot; yra šriftas. Nepadeda tai, kad &quot;Windows&quot; šriftų parinkiklis (kuris _pasirenka_ šriftą, turite nurodyti šrifto išvaizdą, dydį ir apdorojimą) neteisingai pažymi šrifto išvaizdą kaip &quot;Šriftas&quot;.
 
 ## Spausdinimo žymėjimas
 
-Tikriausiai norite, kad Markdown spausdinimo užduotys būtų generuojamos ir kuriamos pagal stilių, ir tai yra numatytoji elgsena. Jei norite spausdinti Markdown kaip šaltinio kodą, galite panaikinti nustatymo žymėjimą `Spausdinti: atvaizduoti žymėjimą` .
+Tikriausiai norite, kad Markdown spausdinimo užduotys būtų generuojamos ir kuriamos pagal stilių, ir tai yra numatytoji elgsena. Jei norite spausdinti Markdown kaip šaltinio kodą, galite panaikinti parametro žymėjimą `Spausdinti: Render Markdown` .
 
 ### Spalvų gama
 
@@ -127,8 +128,8 @@ Spausdinant šaltinio kodą, stiliaus lapai yra sugrupuoti ir gali būti pasirin
 
 ### CSS failų taikymas Markdown dokumentui
 
-* Galite įterpti stiliaus lapo nuorodos žymą tiesiai į Markdown. Tai būdinga dokumentui.  
-* Yra nustatymas, vadinamas "markdown.styles". Tai URL sąrašas. Tiek integruota Markdown peržiūra, tiek Print atitiks šį sąrašą. Galite naudoti absoliučiuosius URL, darbo srities santykinius URL arba dokumentų santykinius URL, kaip parodyta toliau pateiktame pavyzdyje.
+- Galite įterpti stiliaus lapo nuorodos žymą tiesiai į Markdown. Tai būdinga dokumentui.  
+- Yra nustatymas, vadinamas `markdown.styles`. Tai URL sąrašas. Tiek integruota Markdown peržiūra, tiek Print atitiks šį sąrašą. Galite naudoti absoliučiuosius URL, darbo srities santykinius URL arba dokumentų santykinius URL, kaip parodyta toliau pateiktame pavyzdyje.
 
 
 ```json
@@ -143,10 +144,10 @@ Darbo srities santykiniai URL yra geriausias būdas bendrinti išteklius tarp do
 
 ### Stiliaus susiejimas su Markdown
 
-Susiejimas nuo Markdown iki sugeneruoto HTML yra akivaizdus. Lentelės tampa `stalas`, `Th` ir `Td` Elementai. Antraštės yra `H1` į `H9`. Pastraipos yra `P` elementai, ženkleliai ir numeriai yra `Ul` ir `Olis` Elementai. 
+Susiejimas nuo Markdown iki sugeneruoto HTML yra akivaizdus. Lentelės tampa `lentelės`, `ESC_CODESPAN_CLOSE ir ESC_CODESPAN_OPEN td` elementais. Antraštės yra `H1` `H9`. Pastraipos yra `P` elementai, ženkleliai ir numeriai yra `ul` ir `ol` elementai. 
 
 
-Nepamirškite, kad galite įterpti HTML į Markdown, todėl niekas netrukdo jums naudoti `Div` arba `Span` , kad pritaikytumėte CSS klasę Markdown blokui arba paleidimui.
+Nepamirškite, kad galite įterpti HTML į Markdown, todėl niekas netrukdo naudoti `div` arba `intervalo`, kad pritaikytumėte CSS klasę Markdown blokui ar paleidimui.
 
 ## Žiniatinklio serveris
 
@@ -190,8 +191,8 @@ Deja, Markdown plėtiniai paprastai nėra sukonfigūruoti nuotoliniam naudojimui
 
 Jei jūsų poreikis yra skubus, galite pataisyti plėtinius patys. 
 
-1. Raskite plėtinius, kuriuose jie įdiegti jūsų darbo vietoje, skiltyje "~/.vscode/extensions" (sistemoje "Windows" pakeiskite "%userprofile%" į "~")
-2. Redaguokite "package.json" failus, skirtus Markdown plėtiniams, kuriuos norite naudoti nuotoliniuose pagrindiniuose kompiuteriuose. Pridėkite "extensionKind" kaip šakninio lygio atributą. 
+1. Raskite plėtinius, kuriuose jie įdiegti jūsų darbo vietoje, `~/.vscode/extensions` (sistemoje "Windows" pakaitalas `%userprofile%` `~`)
+2. Redaguokite Markdown plėtinių, kuriuos norite naudoti nuotoliniuose pagrindiniuose kompiuteriuose, `package.json` failus. Pridėkite `plėtinįKind` kaip šakninio lygio atributą. 
 3. Kai redagavote visus Markdown plėtinius, iš naujo paleiskite VS kodą.
 4. Įdiekite plėtinį nuotoliniame pagrindiniame kompiuteryje ir tuo pačiu būdu pataisykite plėtinį nuotoliniame pagrindiniame kompiuteryje.
 
@@ -220,15 +221,15 @@ Todėl, jei norite, kad būtų spausdinamas tam tikras formatas, kurio plėtinys
 
 ## Būtinosios sąlygos
 
-* Pirmiausia įsitikinkite, kad galite spausdinti tinklalapį iš savo naršyklės.
-* Vartotojas, kaip veikia VS kodas, turi sugebėti sukurti klausymosi lizdą.
+- Pirmiausia įsitikinkite, kad galite spausdinti tinklalapį iš savo naršyklės.
+- Vartotojas, kaip veikia VS kodas, turi sugebėti sukurti klausymosi lizdą.
 
 
 ## Pirmojo paleidimo rūpesčiai
 
-* Atrodo, kad nieko neįvyksta - iš naujo paleiskite "VS Code".
-* Naršyklė paleidžiama, bet puslapis neįkeliamas – patikrinkite tinklo leidimus.
-* Naršyklė rodo klaidos pranešimą apie CSS failo neradimą - įdiegėte iš VSIX, kurio mes neparuošėme. Gaukite [oficialų paketą] (https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print) ir bandykite dar kartą.
+- Atrodo, kad nieko neįvyksta - iš naujo paleiskite "VS Code".
+- Naršyklė paleidžiama, bet puslapis neįkeliamas – patikrinkite tinklo leidimus.
+- Naršyklė rodo klaidos pranešimą apie CSS failo neradimą - įdiegėte iš VSIX, kurio mes neparuošėme. Gaukite [oficialų paketą](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print) ir bandykite dar kartą.
 
 
 Jei kažkas negerai arba turite patobulinimo idėją, kviečiame užregistruoti problemą "GitHub" saugykloje.
@@ -241,26 +242,26 @@ Naudojama naršyklė turės įtakos jūsų patirčiai.
 
 Norėdami gauti geriausius spausdinimo rezultatus, įdiekite "Chromium" pagrįstą naršyklę arba "Firefox". Jei nenorite, kad tai būtų numatytoji naršyklė, pasinaudokite alternatyvios naršyklės nustatymais. **Šio leidimo metu dėl komandų maršruto parinkimo problemų spausdinimas iš nuotolinių darbo sričių vėl buvo naudojamas naudojant numatytąjį spausdintuvą. Visas aptarnavimas bus atkurtas kuo greičiau.**
 
-Žinoma, kad šie dalykai veikia gerai.* Drąsus
-* Chromas
-* Chromas
-* Kraštas
-* "Firefox"
+Žinoma, kad šie dalykai veikia gerai.- Drąsus
+- Chromas
+- Chromas
+- Kraštas
+- "Firefox"
 
 
 ### NEREKOMENDUOJAMA spausdinti
 
-* "Edge Classic" nebepalaikoma.
-* "Internet Explorer" nepalaikoma.
+- "Edge Classic" nebepalaikoma.
+- "Internet Explorer" nepalaikoma.
 
 
 ## Markdown plėtiniai ir pakartojimas
 
-Norėdami naudoti "Print" su nuotoliniu pagrindiniu kompiuteriu, turite jį įdiegti **nuotoliniame pagrindiniame kompiuteryje**. 
+Norėdami naudoti "Print" su nuotoliniu pagrindiniu kompiuteriu, turite jį **įdiegti nuotolinio pagrindinio kompiuterio**. 
 
-Norint pasinaudoti Markdown plėtinio pranašumais spausdinant dokumentą iš nuotolinio pagrindinio kompiuterio, Markdown plėtinys turi būti sukurtas naudojant `pratęsimasKind` eurų. `Darbo srities` _ir_ Jis turi būti įdiegtas nuotoliniame pagrindiniame kompiuteryje. 
+Norint pasinaudoti Markdown plėtinio pranašumais spausdinant dokumentą iš nuotolinio pagrindinio kompiuterio, Markdown plėtinys turi būti pastatytas su `plėtiniuKind` `darbo srities` _ir_ jis turi būti įdiegtas nuotoliniame pagrindiniame kompiuteryje. 
 
-Dauguma tokių plėtinių nėra sukurti `Darbo srities`. Jie gali būti trivialiai nustatyti modifikuojant jų `package.json`. Deja, ši rankinė pataisa greičiausiai bus prarasta, kai plėtinys bus atnaujintas, todėl turėtumėte iškelti problemą su pataisomų plėtinių autoriumi.
+Dauguma tokių plėtinių nėra sukurti `darbo vietos`. Jie gali būti trivialiai nustatyti keičiant jų `package.json`. Deja, ši rankinė pataisa greičiausiai bus prarasta, kai plėtinys bus atnaujintas, todėl turėtumėte iškelti problemą su pataisomų plėtinių autoriumi.
 
 ## Alternatyvi naršyklė
 
@@ -274,14 +275,14 @@ Tiek automatinis citavimas, tiek tarpų pabėgimas yra nesuderinami su komandin�
 
 "Chrome" gali išsaugoti spausdintuvą, popieriaus dydį ir paraščių pasirinkimus tarp spausdinimo užduočių. Dėl kai kurių "Chrome" komandų eilutės parinkčių pranešama apie klaidas, net jei spausdinti pavyksta. 
 
-Kai kurie "Chrome" papildiniai trukdo spausdinimo užduočių stiliui. Nors galima slopinti papildinius naudojant `--išjungti papildinius` tai neveikia, kai jau veikia "Chrome" egzempliorius. Nutarė `--Inkognito` Jungiklis slopina papildinius, kai yra veikiantis egzempliorius, tačiau turi savo problemų.
+Kai kurie "Chrome" papildiniai trukdo spausdinimo užduočių stiliui. Nors galima slopinti papildinius naudojant `--disable-plugins` tai neveikia, kai jau veikia "Chrome" egzempliorius. `--incognito` jungiklis slopina papildinius, kai yra veikiantis egzempliorius, tačiau turi savo problemų.
 
 ## Pranešimas apie problemą
 
-Jei jūs _dar_ nepavyksta priversti spausdinimo veikti, [Iškelkite problemą dėl saugyklos](https://github.com/PDConSec/vsc-print/issues). Mes stengsimės jums padėti.
+Jei vis tiek ESC_EM_OPEN ESC_EM_CLOSE negalite priversti spausdinimo veikti, [iškelti problemą saugykloje](https://github.com/PDConSec/vsc-print/issues). Mes stengsimės jums padėti.
 
 Mes galime paprašyti jūsų padidinti registravimo lygį, atkurti problemą ir atsiųsti mums žurnalą.
 
 ### Registravimo
 
-Nustatykite registravimo lygį naudodami `Spausdinti: žurnalo lygis` parametras. Pagal numatytuosius nustatymus `klaida` (minimalus registravimas), bet galite jį paversti iki galo `Derinimo` kuris yra labai išsamus ar net `Kvailas` kuris netgi registruos skambučius į šiukšlių surinkėją.
+Nustatykite registravimo lygį naudodami parametrą `Spausdinti: žurnalo lygis`. Pagal numatytuosius nustatymus tai `klaidų` (minimalus registravimas), tačiau galite jį paversti iki `derinimo`, kuris yra labai išsamus ar net `kvailas` kuris netgi registruos skambučius į šiukšlių surinkėją.

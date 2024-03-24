@@ -1,8 +1,9 @@
-1. [Általános használat] (#1)
-2. [A beállítás testreszabása] (#2)
-3. [Markdown] (#3)
-4. [Más formátumok nyomtatása] (#4)
-5. [Hibaelhárítás] (#5)
+1. ESC_LINK_OPEN Az IzE ESC_LINK_CLOSE általános használata ESC_LINK_SPLIT
+2. [A beállítás testreszabása](#2)
+3. [Markdown](#3)
+	1. altétel
+4. ESC_LINK_OPEN Az IzQ ESC_LINK_CLOSE ESC_LINK_SPLIT renderelt egyéb formátumok nyomtatása
+5. ESC_LINK_OPEN IzU ESC_LINK_CLOSE hibaelhárítása ESC_LINK_SPLIT
 
 
 <a name="1"></a>
@@ -11,20 +12,20 @@
 
 Többféleképpen is nyomtathat.
 
-* Az aktív dokumentumot kinyomtathatja ikon vagy helyi menü segítségével.
-* Kinyomtathat egy kijelölést az aktív dokumentumból, ikon vagy helyi menü segítségével.
-* Egy vagy több filse-t közvetlenül a fájlkezelő panelről nyomtathat egy mappa, fájl vagy többszörös fájlválasztás helyi menüjével.
-* A fájlok címezhetők a fájlútvonalukkal. A cím nem jelenik meg a dokumentumban, de egyes böngészők használhatják a fejlécekben.
-  - A következő formátumok közül választhat. 
-      - Nincs útvonal
-      - Rövidítve (például 'D:\...\containing-folder\file.ext')
-      - Munkaterület relatív 
-* A fájlok fájlelérési útja címsorként jelenhet meg a dokumentum elején.
-  - Egy beállítás határozza meg, hogy relatív vagy abszolút fájlelérési utakat kell-e használni.
-  - A nem munkaterületi fájlok mindig abszolútot használnak.
-  - Az abszolút elérési utak hullámvonallá alakulnak, ha a felhasználó kezdőkönyvtárában vannak.
-* Egy beállítás határozza meg, hogy megjelenjen-e a fájl elérési útjának fejléce az egyedileg nyomtatott fájlok elején.
-* A kizárási listák mappa- és fájlkijelölésekre egyaránt vonatkoznak. Ezek célja a nem nyomtatható bináris fájlok figyelmen kívül hagyása.
+- Az aktív dokumentumot kinyomtathatja ikon vagy helyi menü segítségével.
+- Kinyomtathat egy kijelölést az aktív dokumentumból, ikon vagy helyi menü segítségével.
+- Egy vagy több filse-t közvetlenül a fájlkezelő panelről nyomtathat egy mappa, fájl vagy többszörös fájlválasztás helyi menüjével.
+- A fájlok címezhetők a fájlútvonalukkal. A cím nem jelenik meg a dokumentumban, de egyes böngészők használhatják a fejlécekben.
+	- A következő formátumok közül választhat. 
+		- Nincs elérési út
+		- Rövidítve (például `D:\...\containing-folder\file.ext`)
+		- Munkaterület relatív
+- A fájlok fájlelérési útja címsorként jelenhet meg a dokumentum elején.
+	- Egy beállítás határozza meg, hogy relatív vagy abszolút elérési utat kell-e használni.
+	- A nem munkaterületi fájlok mindig abszolút értéket használnak.
+	- Az abszolút elérési utak hullámvonallá alakulnak, ha a felhasználó kezdőkönyvtárában vannak.
+- Egy beállítás határozza meg, hogy megjelenjen-e a fájl elérési útjának fejléce az egyedileg nyomtatott fájlok elején.
+- A kizárási listák mappa- és fájlkijelölésekre egyaránt vonatkoznak. Ezek célja a nem nyomtatható bináris fájlok figyelmen kívül hagyása.
 
 
 A Markdown-dokumentumok renderelhetők és stilizálhatók. Ezt a Markdown szakasz részletezi.
@@ -35,17 +36,17 @@ Az aktív dokumentum kinyomtatásához kattintson a nyomtató ikonjára a dokume
 
 ## Kijelölés nyomtatása az aktív dokumentumban
 
-Jelöljön ki egy többsoros szövegblokkot az aktív dokumentumban. Ezután kattintson a nyomtató ikonjára a dokumentumfülek jobb oldalán, vagy kattintson a jobb gombbal a kijelölésre, és válassza a `Nyomtat` a helyi menüből. Amikor megjelenik a helyi menü, `Nyomtat` a beállítástól függően felül (vagy annak közelében), alján vagy sehol sem jelenik meg `Nyomtatás: Szerkesztő helyi menü elempozíciója` .
+Jelöljön ki egy többsoros szövegblokkot az aktív dokumentumban. Ezután kattintson a nyomtató ikonjára a dokumentumfülek jobb oldalán, vagy kattintson a jobb gombbal a kijelölésre, és válassza a `Nyomtatás` lehetőséget a helyi menüből. Amikor megjelenik a helyi menü, `Nyomtatás` a beállítás tetején, alján vagy sehol `Nyomtatás: Szerkesztő helyi menüelem pozíciója` beállításától függően jelenik meg.
 
-A nyomaton lévő sorszámok igazodnak a szerkesztőben lévő sorszámokhoz, függetlenül attól, hogy azok láthatók-e vagy sem. Tehát ha egy kódellenőrzés során egy 1145-ös kódszámú sort vitat meg, és megnyitja a fájlt annak módosításához, írja be a következőt: `Ctrl+G` majd 1145 `[Belépés]` a kurzort közvetlenül a kérdéses kódsorra helyezi.
+A nyomaton lévő sorszámok igazodnak a szerkesztőben lévő sorszámokhoz, függetlenül attól, hogy azok láthatók-e vagy sem. Tehát ha egy 1145-ös kódsorról beszél egy kódáttekintésben, és megnyitja a fájlt annak módosításához, írja be `Ctrl+G`, majd az 1145 `[Enter]` billentyűkombinációt, akkor a kurzort közvetlenül a kérdéses kódsorra helyezi.
 
 ## Fájl nyomtatása megnyitás nélkül
 
-Az aktív dokumentumtól eltérő fájl nyomtatásához keresse meg azt az EXPLORER ablaktáblán, és kattintson rá jobb gombbal. A fájl helyi menüjében `Nyomtat` mindig a menü tetején vagy annak közelében jelenik meg. Ezzel kinyomtatja a teljes fájlt.
+Az aktív dokumentumtól eltérő fájl nyomtatásához keresse meg azt az EXPLORER ablaktáblán, és kattintson rá jobb gombbal. A fájl helyi menüjében `Nyomtatás` mindig a menü tetején vagy annak közelében jelenik meg. Ezzel kinyomtatja a teljes fájlt.
 
 ## Egy mappa összes fájljának nyomtatása
 
-Ha megnyomja a `F1` és típus `nyomtatási mappa` Meg fogja találni, hogy az aktív dokumentumot tartalmazó mappában lévő összes nyomtatható fájlt kinyomtathatja. Egyetlen nyomtatási feladat jön létre, amelyben az összes fájl neve fejléccel van elválasztva.
+Ha megnyomja `F1` billentyűt, és beírja `nyomtatási mappát,` rájön, hogy az aktív dokumentumot tartalmazó mappában lévő összes nyomtatható fájlt kinyomtathatja. Egyetlen nyomtatási feladat jön létre, amelyben az összes fájl neve fejléccel van elválasztva.
 
 <a name="2"></a>
 
@@ -55,33 +56,33 @@ A legtöbb ilyen beállítás személyre szabja a felhasználói élményt (ikon
 
 Itt található az elérhető beállításnevek listája, ahogyan azok megjelennek a konfigurációs fájlban.
 
-* 'print.alternateBrowser' : alternatív böngésző engedélyezése/letiltása
-* 'print.browserPath' : a webböngésző elérési útja
-* 'print.colourScheme' : a szintaxis színezésére használt stíluslap
-* 'print.editorContextMenuItemPosition' : a 'Print' pozíciója a szerkesztő helyi menüjében
-* 'print.editorTitleMenuButton' : a nyomtatás gomb megjelenítése a szerkesztő címsormenüjében
-* 'print.fontSize' : betűméret (opciók 6 és 13 pt között)
-* 'print.formatMarkdown' : a Markdown megjelenítése stilizált HTML-ként nyomtatáskor
-* 'print.lineNumbers' : be, ki vagy örököl (a szerkesztőtől)
-* 'print.line Pacing' : egyszeres, másfél vagy dupla sorközű
-* 'print.printAndClose' : nyomtatás után zárja be a böngészőt
-* 'print.folder.include': a belefoglalandó fájlok mintája. Az üres mindennek megfelel.
-* 'print.folder.exclude': kizárandó minták
-* 'print.folder.maxFiles': azon fájlok maximális száma, amelyek tartalma egy mappa nyomtatásakor megjelenik
-* 'print.folder.maxLines': az ennél a küszöbértéknél több sort tartalmazó fájlokat a rendszer figyelmen kívül hagyja
-* 'print.logLevel': szabályozza a naplófájlba kerülő részletesség szintjét
-* 'print.filepathAsDocumentHeading': szabályozza a fájl elérési útjának címsorként való használatát a dokumentum elején
-* 'print.filepathAsDocumentTitle': szabályozza a fájl elérési útjának dokumentumcímként való használatát (egyes böngészők az oldalfejlécben használják)
-* 'print.filepathHeadingForIndividuallyPrintedDocuments': azt szabályozza, hogy a fájl elérési útjának fejléce megjelenjen-e az egyedileg nyomtatott dokumentumok elején
+- `print.alternateBrowser` : alternatív böngésző engedélyezése/letiltása
+- `print.browserPath` : a webböngésző elérési útja
+- `print.colourScheme` : a színezéshez használt stíluslap szintaxis
+- `print.editorContextMenuItemPosition` : `nyomtatási` pozíciója a szerkesztő helyi menüjében
+- `print.editorTitleMenuButton` : nyomtatás gomb megjelenítése a szerkesztő címsormenüjében
+- `print.fontSize` : a betűméret (6 és 13 pt közötti beállítások)
+- `print.formatMarkdown` : Markdown renderelése stilizált HTML-ként nyomtatáskor
+- `print.lineNumbers` : be, ki vagy öröklés (a szerkesztőtől)
+- `print.line Térköz` : egyszeres, másfél vagy dupla sorközű
+- `print.printAndClose` : nyomtatás után zárja be a böngészőt
+- `print.folder.include`: mintát a belefoglalandó fájlokhoz. Az üres mindennek megfelel.
+- `print.folder.exclude`: kizárandó minták
+- `print.folder.maxFiles`: azon fájlok maximális száma, amelyek tartalma mappa nyomtatásakor jelenik meg
+- `print.folder.maxLines`: az ennél a küszöbértéknél több sort tartalmazó fájlokat a rendszer figyelmen kívül hagyja
+- `print.logLevel`: szabályozza a naplófájlba kerülő részletességi szintet
+- `print.filepathAsDocumentHeading`: a fájl elérési útjának címsorként való használatát szabályozza a dokumentum elején
+- `print.filepathAsDocumentTitle`: szabályozza a fájl elérési útjának dokumentumcímként való használatát (egyes böngészők az oldalfejlécben használják)
+- `print.filepathHeadingForIndividuallyPrintedDocuments`: azt vezérli, hogy a fájl elérési útjának fejléce megjelenjen-e az egyedileg nyomtatott dokumentumok elején
 
 
 ## A felhasználói felület testreszabása
 
-Beállíthatja, hogy a nyomtatás ikon megjelenjen-e az eszközsoron, amikor a szerkesztőablak fókuszát helyezi. Ez a beállítás címkével van ellátva `Szerkesztő címmenü gombja`.
+Beállíthatja, hogy a nyomtatás ikon megjelenjen-e az eszközsoron, amikor a szerkesztőablak fókuszát helyezi. Ennek a beállításnak a címkéje `szerkesztő címsorának menügombja`.
 
-A &quot;Nyomtatás&quot; menüpont felül, alul vagy sehol sem jelenjen-e meg a helyi menükben a `Szerkesztő helyi menü elem pozíciója` beállítás.
+A `Editor Context Menu Item Position` beállításával szabályozhatja, hogy a &quot;Nyomtatás&quot; menüpont felül, alul vagy sehol sem jelenjen-e meg a helyi menükben.
 
-Amikor a `Nyomtatás és bezárás` beállítás be van jelölve, a nyomtatás automatikusan megnyitja a böngésző Nyomtatás párbeszédpaneljét, majd nyomtatás vagy megszakítás után automatikusan bezárja a böngészőt. Ennek kikapcsolásával megnyílik a böngésző, amelyben a renderelt dokumentum készen áll az ellenőrzésre. Ha ezután manuálisan nyitja meg a Nyomtatás párbeszédpanelt, a nyomtatás vagy a megszakítás nem zárja be a böngészőt.
+Ha a `Nyomtatás és bezárás` beállítás be van jelölve, a nyomtatás automatikusan megnyitja a böngésző Nyomtatás párbeszédpaneljét, majd nyomtatás vagy megszakítás után automatikusan bezárja a böngészőt. Ennek kikapcsolásával megnyílik a böngésző, amelyben a renderelt dokumentum készen áll az ellenőrzésre. Ha ezután manuálisan nyitja meg a Nyomtatás párbeszédpanelt, a nyomtatás vagy a megszakítás nem zárja be a böngészőt.
 
 ## Adott böngésző használata nyomtatáshoz
 
@@ -91,7 +92,7 @@ Alapértelmezés szerint a nyomtatás az alapértelmezett böngészőt használj
 
 Annak érdekében, hogy olyan böngészővel is nyomtathasson, amely nem az alapértelmezett böngésző, megadhatja egy másik böngésző elérési útját, és van egy jelölőnégyzet is, amely lehetővé teszi, hogy ezt az elérési út elvesztése nélkül be- és kikapcsolja.
 
-Ezek a beállítások címkével vannak ellátva `Böngésző elérési útja` és `Alternatív böngésző` illetőleg.
+Ezek a beállítások `Böngésző elérési útja` és `Alternatív böngésző` címkével vannak megjelölve.
 
 Az alternatív böngésző elérési útja automatikusan idéződik a Windows rendszeren, és Unix alapú platformokon a szóközök escape-karakterek. Sajnos ez nem kompatibilis a parancssori kapcsolók biztosításával.
 
@@ -99,7 +100,7 @@ Ha parancssori kapcsolókat kell megadnia, hozzon létre egy kötegfájlt (vagy 
 
 ## Forráskód nyomtatása
 
-A `Színséma` Beállítás: Megadhatja a szintaxis színezéséhez használt színsémát. A választási lehetőségek a világos témákra korlátozódnak, mivel a nyomtatók fehér papírt használnak. 
+A `Színséma` beállítással megadhatja a szintaxis szerinti színezéshez használt színsémát. A választási lehetőségek a világos témákra korlátozódnak, mivel a nyomtatók fehér papírt használnak. 
 
 Ha az aktív dokumentumot nyomtatja, és többsoros kijelölés van, csak a kijelölés lesz kinyomtatva.
 
@@ -107,13 +108,13 @@ Ha az aktív dokumentumot nyomtatja, és többsoros kijelölés van, csak a kije
 
 A betűtípust a VS Code szerkesztő beállításai határozzák meg. Ha a képernyőn megjelenik a Fira Code, akkor ez lesz kinyomtatva. 
 
-A _méret_ A nyomtatott szöveg nyomtatása egy Nyomtatás beállítás, mert előfordulhat, hogy a képernyőn legjobban működő méret nem feltétlenül egyezik meg a papíron legjobban működő mérettel. 
+A nyomtatott szöveg ESC_EM_OPEN ESC_EM_CLOSE mérete Nyomtatás beállítás, mert előfordulhat, hogy a képernyőn legjobban működő méret nem egyezik meg a papíron legjobban működő mérettel. 
 
-Ha kíváncsi arra, hogy miért nevezzük betűtípusnak, és nem betűtípusnak, az azért van, mert a betűtípus egy adott betűtípus egy adott méretben és kezelésben. A &quot;12pt Times italic&quot; egy betűtípus. A &quot;Times&quot; egy betűtípus. Nem segít, hogy a Windows betűtípus-választó (amely _Nem_ válasszon egy betűtípust, meg kell adnia a betűtípust, a méretet és a kezelést) tévesen &quot;Betűtípus&quot; címkével látja el a betűtípust.
+Ha kíváncsi arra, hogy miért nevezzük betűtípusnak, és nem betűtípusnak, az azért van, mert a betűtípus egy adott betűtípus egy adott méretben és kezelésben. A &quot;12pt Times italic&quot; egy betűtípus. A &quot;Times&quot; egy betűtípus. Nem segít, hogy a Windows betűtípus-választó (amely ESC_EM_OPEN ESC_EM_CLOSE választ betűtípust, meg kell adnia a betűtípust, a méretet és a kezelést) tévesen &quot;betűtípusként&quot; címkézi a betűtípust.
 
 ## Markdown nyomtatása
 
-Valószínűleg renderelni és stilizálni szeretné a Markdown nyomtatási feladatokat, és ez az alapértelmezett viselkedés. Ha forráskódként szeretné kinyomtatni a Markdownt, törölje a jelölést a beállításból `Nyomtatás: Renderelés Markdown` .
+Valószínűleg renderelni és stilizálni szeretné a Markdown nyomtatási feladatokat, és ez az alapértelmezett viselkedés. Ha forráskódként szeretné kinyomtatni a Markdownt, törölje a jelet a Nyomtatás: Renderelés Markdown ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN beállításból.
 
 ### Színséma
 
@@ -127,8 +128,8 @@ A forráskód nyomtatásához a stíluslapok kötegelve vannak, és név szerint
 
 ### CSS-fájlok alkalmazása Markdown-dokumentumra
 
-* A stíluslap linkcímkét közvetlenül a Markdownba ágyazhatja be. Ez a dokumentumra jellemző.  
-* Van egy "markdown.styles" nevű beállítás. Ez az URL-címek listája. Mind a beépített Markdown-előnézet, mind a Nyomtatás tiszteletben tartja ezt a listát. Használhat abszolút URL-címeket, munkaterület relatív URL-címeit vagy dokumentumok relatív URL-címeit, ahogy az alábbi példában látható.
+- A stíluslap linkcímkét közvetlenül a Markdownba ágyazhatja be. Ez a dokumentumra jellemző.  
+- Van egy `markdown.styles nevű beállítás`. Ez az URL-címek listája. Mind a beépített Markdown-előnézet, mind a Nyomtatás tiszteletben tartja ezt a listát. Használhat abszolút URL-címeket, munkaterület relatív URL-címeit vagy dokumentumok relatív URL-címeit, ahogy az alábbi példában látható.
 
 
 ```json
@@ -143,10 +144,10 @@ A munkaterület relatív URL-címei a legjobb módja az erőforrások dokumentum
 
 ### Stílus társítása a Markdownnal
 
-A Markdownról a generált HTML-re való leképezés nyilvánvaló. A táblázatok `asztal`, `Th` és `Td` Elemek. A címsorok a következők: `H1` hoz `H9`. A bekezdések a következők: `P` elemek, felsorolásjelek és számok `Ul` és `Ol` Elemek. 
+A Markdownról a generált HTML-re való leképezés nyilvánvaló. A táblázatok `ESC_CODESPAN_CLOSE táblázattá válnak, ESC_CODESPAN_OPEN th` és `td` elemek. A címsorok `H1` `H9`. A bekezdések `P` elemek, felsorolásjelek és számok `ul` és `ol` elemek. 
 
 
-Ne felejtse el, hogy HTML-t ágyazhat be a Markdownba, így semmi sem akadályozza meg a használatban `Div` vagy `átível` gombra egy CSS-osztály alkalmazásához a Markdown blokkjára vagy futtatására.
+Ne felejtsd el, hogy beágyazhatsz HTML-t a Markdownba, így semmi sem akadályoz meg abban, hogy `div` vagy `span` használatával CSS osztályt alkalmazz egy blokkra vagy Markdown futtatásra.
 
 ## Webszerver
 
@@ -190,8 +191,8 @@ Sajnos a Markdown-kiterjesztések általában nincsenek távoli használatra kon
 
 Ha sürgős az igénye, saját maga is javíthatja a bővítményeket. 
 
-1. Keresse meg azokat a bővítményeket, amelyekre telepítve vannak a munkaállomásán a "~/.vscode/extensions" mappában (Windows rendszeren cserélje ki a "%userprofile%" kifejezést a "~" helyére)
-2. Szerkessze a távoli gazdagépeken használni kívánt Markdown-bővítmények "package.json" fájljait. Adja hozzá az "extensionKind" attribútumot gyökérszintű attribútumként. 
+1. Keresse meg azokat a bővítményeket, amelyekre telepítve vannak a munkaállomásán a `~/.vscode/extensions` (Windows rendszeren helyettesítse be a `%userprofile%` `~`)
+2. Szerkessze a távoli gazdagépeken használni kívánt Markdown-bővítmények `package.json` fájljait. Adja hozzá a `extensionKind` gyökérszintű attribútumként. 
 3. Az összes Markdown-bővítmény szerkesztése után indítsa újra a VS Code-ot.
 4. Telepítse a bővítményt a távoli gazdagépre, és ugyanúgy javítsa a bővítményt a távoli gazdagépen.
 
@@ -220,15 +221,15 @@ Ennek eredményeként, ha egy adott formátumhoz szeretne renderelt nyomtatást 
 
 ## Előfeltételek
 
-* Kezdje azzal, hogy megbizonyosodik arról, hogy ki tudja-e nyomtatni a weboldalt a böngészőből.
-* A VS Code futtatásához használt felhasználónak képesnek kell lennie figyelő szoftvercsatorna létrehozására.
+- Kezdje azzal, hogy megbizonyosodik arról, hogy ki tudja-e nyomtatni a weboldalt a böngészőből.
+- A VS Code futtatásához használt felhasználónak képesnek kell lennie figyelő szoftvercsatorna létrehozására.
 
 
 ## Első indítási gondok
 
-* Úgy tűnik, semmi sem történik – indítsa újra a VS Code-ot.
-* A böngésző elindul, de nem töltődik be az oldal – ellenőrizze a hálózati engedélyeket.
-* A böngésző hibaüzenetet jelenít meg arról, hogy nem található CSS-fájl — olyan VSIX-fájlból telepítette, amelyet nem mi készítettünk elő. Szerezze be a [hivatalos csomagot](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print), és próbálja újra.
+- Úgy tűnik, semmi sem történik – indítsa újra a VS Code-ot.
+- A böngésző elindul, de nem töltődik be az oldal – ellenőrizze a hálózati engedélyeket.
+- A böngésző hibaüzenetet jelenít meg arról, hogy nem található CSS-fájl — olyan VSIX-fájlból telepítette, amelyet nem mi készítettünk elő. Szerezze be a [hivatalos csomagot](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print), és próbálja újra.
 
 
 Ha valami más nem stimmel, vagy van egy fejlesztési ötlete, kérjük, naplózzon egy problémát a GitHub-adattárban.
@@ -241,26 +242,26 @@ A használt böngésző befolyásolja a felhasználói élményt.
 
 A legjobb nyomtatási eredmény érdekében telepítsen egy Chromium-alapú böngészőt vagy Firefoxot. Ha nem szeretné, hogy ez legyen az alapértelmezett böngésző, használja ki az alternatív böngésző beállításait. **A kiadás idején a parancs-útválasztással kapcsolatos problémák miatt a távoli munkaterületekről történő nyomtatás visszaállt az alapértelmezett nyomtató használatára. A teljes szolgáltatást a lehető leghamarabb helyreállítják.**
 
-Az alábbiak ismerten jól működnek.* Bátor
-* Króm
-* Króm
-* Perem
-* Firefox
+Az alábbiak ismerten jól működnek.- Bátor
+- Króm
+- Króm
+- Perem
+- Firefox
 
 
 ### NEM ajánlott nyomtatáshoz
 
-* A klasszikus Edge már nem támogatott.
-* Az Internet Explorer nem támogatott.
+- A klasszikus Edge már nem támogatott.
+- Az Internet Explorer nem támogatott.
 
 
 ## Markdown-bővítmények és távelérés
 
-A Nyomtatás távoli állomással való használatához telepítenie kell azt **a távoli gazdagépen**. 
+Ha távoli állomással szeretné használni a Nyomtatás funkciót, **kell telepítenie azt a távoli állomásra**. 
 
-Ahhoz, hogy kihasználhassa a Markdown-bővítmény előnyeit, amikor távoli állomásról nyomtat dokumentumot, a Markdown-bővítményt egy `extensionKind` ból `Munkaterület` _és_ Telepíteni kell a távoli gazdagépre. 
+Ahhoz, hogy kihasználhassa a Markdown-bővítmény előnyeit, amikor távoli gazdagépről nyomtat dokumentumot, a Markdown-bővítményt `munkaterület-ESC_CODESPAN_CLOSE _ESC_CODESPAN_OPEN extensionKind` kell létrehozni, és_ telepíteni kell a távoli gazdagépre. 
 
-A legtöbb ilyen kiterjesztés nem a következőre készült: `Munkaterület`. Triviálisan rögzíthetők a `package.json`. Sajnos ez a kézi javítás valószínűleg elveszik, amikor a bővítményt frissítik, ezért problémát kell felvetnie a javítandó bővítmények szerzőjével.
+A legtöbb ilyen bővítmény nem `munkaterülethez készült,`. Triviálisan rögzíthetők a `package.json` módosításával. Sajnos ez a kézi javítás valószínűleg elveszik, amikor a bővítményt frissítik, ezért problémát kell felvetnie a javítandó bővítmények szerzőjével.
 
 ## Alternatív böngésző
 
@@ -274,14 +275,14 @@ Mind az automatikus idézés, mind a szóközök elhagyása nem kompatibilis a p
 
 Előfordulhat, hogy a Chrome megőrzi a nyomtatót, a papírméretet és a nyomtatási feladatok közötti margóbeállításokat. A Chrome egyes parancssori opciói hibákat okoznak annak ellenére, hogy a nyomtatás sikeres. 
 
-Egyes Chrome-bővítmények zavarják a nyomtatási feladatok stílusát. Bár lehetséges a bővítmények elnyomása `--disable-plugins` ez nem működik, ha már fut a Chrome-példány. A `--inkognitó` A kapcsoló letiltja a beépülő modulokat, ha van futó példány, de saját problémái vannak.
+Egyes Chrome-bővítmények zavarják a nyomtatási feladatok stílusát. Bár a beépülő modulokat el lehet nyomni `--disable-plugins` ez nem működik, ha már van futó Chrome-példány. A kapcsoló `--inkognitó` letiltja a beépülő modulokat, ha futó példány van, de saját problémái vannak.
 
 ## Probléma jelentése
 
-Ha Ön _még mindig_ nem tudja működésbe hozni a nyomtatást, [probléma felvetése az adattárban](https://github.com/PDConSec/vsc-print/issues). Megpróbálunk segíteni.
+Ha továbbra sem tudja működésre ESC_EM_OPEN ESC_EM_CLOSE a Nyomtatást, [vessen fel egy problémát az adattárban](https://github.com/PDConSec/vsc-print/issues). Megpróbálunk segíteni.
 
 Megkérhetjük, hogy tekerje fel a naplózási szintet, reprodukálja a problémát, majd küldje el nekünk a naplót.
 
 ### Fakitermelés
 
-Állítsa be a naplózási szintet a `Nyomtatás: Naplózási szint` beállítás. Ez alapértelmezés szerint a következő: `hiba` (minimális naplózás), de egészen `Debug` ami nagyon részletes, vagy akár `ostoba` amely még a szemétgyűjtő hívásait is naplózza.
+Állítsa be a naplózási szintet a `Nyomtatás: Naplózási szint` beállítással. Ez alapértelmezés szerint `ESC_CODESPAN_CLOSE hibát (minimális naplózás), de egészen ESC_CODESPAN_OPEN` hibakeresésig is felállíthatja, amely nagyon részletes, vagy akár `ostoba`, amely még a szemétgyűjtő hívásait is naplózza.

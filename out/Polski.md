@@ -1,8 +1,9 @@
-1. [Ogólne zastosowanie] (#1)
-2. [Dostosowywanie konfiguracji] (#2)
-3. [Znaczniki cenowe] (#3)
-4. [Drukowanie innych formatów renderowanych] (#4)
-5. [Rozwiązywanie problemów] (#5)
+1. [Ogólne zastosowanie](#1)
+2. [Dostosowywanie konfiguracji](#2)
+3. [Markdown](#3)
+	1. Podelement
+4. [Drukowanie innych formatów renderowanych](#4)
+5. [Rozwiązywanie problemów](#5)
 
 
 <a name="1"></a>
@@ -11,20 +12,20 @@
 
 Istnieje kilka sposobów drukowania.
 
-* Aktywny dokument można wydrukować za pomocą ikony lub menu kontekstowego.
-* Możesz wydrukować wybór z aktywnego dokumentu, za pomocą ikony lub menu kontekstowego.
-* Możesz wydrukować jeden lub więcej plików bezpośrednio z panelu eksploratora plików, za pomocą menu kontekstowego w folderze, pliku lub wielu plikach.
-* Pliki mogą być tytułowane za pomocą ich ścieżki do pliku. Tytuł nie pojawia się w dokumencie, ale może być używany w nagłówkach w niektórych przeglądarkach.
-  - Możesz wybrać jeden z następujących formatów. 
-      - Brak ścieżki
-      - Skrócony (np. 'D:\...\folder-zawierający\plik.ext')
-      - Względna przestrzeń robocza 
-* Ścieżka plików może być wyświetlana jako nagłówek na początku dokumentu.
-  - Ustawienie określa, czy mają być używane względne czy bezwzględne ścieżki plików.
-  - Pliki nienależące do obszaru roboczego zawsze używają wartości bezwzględnej.
-  - Ścieżki bezwzględne są konwertowane na ścieżki tyldy, gdy znajdują się w katalogu domowym użytkownika.
-* Ustawienie określa, czy nagłówek ścieżki pliku pojawia się na początku indywidualnie drukowanych plików.
-* Listy wykluczeń dotyczą zarówno wybranych folderów, jak i plików. Ich celem jest ignorowanie niedrukowalnych plików binarnych.
+- Aktywny dokument można wydrukować za pomocą ikony lub menu kontekstowego.
+- Możesz wydrukować wybór z aktywnego dokumentu, za pomocą ikony lub menu kontekstowego.
+- Możesz wydrukować jeden lub więcej plików bezpośrednio z panelu eksploratora plików, za pomocą menu kontekstowego w folderze, pliku lub wielu plikach.
+- Pliki mogą być tytułowane za pomocą ich ścieżki do pliku. Tytuł nie pojawia się w dokumencie, ale może być używany w nagłówkach w niektórych przeglądarkach.
+	- Możesz wybrać jeden z następujących formatów. 
+		- Brak ścieżki
+		- Skrócony (np. `D:\...\folder-zawierający\plik.ext`)
+		- Względny obszar roboczy
+- Ścieżka plików może być wyświetlana jako nagłówek na początku dokumentu.
+	- Ustawienie określa, czy mają być używane względne czy bezwzględne ścieżki plików.
+	- Pliki nienależące do obszaru roboczego zawsze używają wartości bezwzględnej.
+	- Ścieżki bezwzględne są konwertowane na ścieżki tyldowe, gdy znajdują się w katalogu domowym użytkownika.
+- Ustawienie określa, czy nagłówek ścieżki pliku pojawia się na początku indywidualnie drukowanych plików.
+- Listy wykluczeń dotyczą zarówno wybranych folderów, jak i plików. Ich celem jest ignorowanie niedrukowalnych plików binarnych.
 
 
 Dokumenty Markdown mogą być renderowane i stylizowane. Jest to szczegółowo opisane w sekcji Markdown.
@@ -35,17 +36,17 @@ Aby wydrukować aktywny dokument, wystarczy kliknąć ikonę drukarki po prawej 
 
 ## Drukowanie zaznaczenia w aktywnym dokumencie
 
-Zaznacz wielowierszowy blok tekstu w aktywnym dokumencie. Następnie kliknij ikonę drukarki po prawej stronie kart dokumentu lub kliknij prawym przyciskiem myszy zaznaczenie i wybierz `Drukować` z menu kontekstowego. Gdy pojawi się menu kontekstowe, `Drukować` pojawia się na górze, na dole lub w pobliżu, w zależności od ustawienia `Drukuj: Pozycja pozycji menu kontekstowego edytora` .
+Zaznacz wielowierszowy blok tekstu w aktywnym dokumencie. Następnie kliknij ikonę drukarki po prawej stronie kart dokumentu lub kliknij prawym przyciskiem myszy zaznaczenie i wybierz `Drukuj` z menu kontekstowego. Gdy pojawi się menu kontekstowe, `Drukuj` pojawi się na górze, na dole lub nigdzie, w zależności od ustawienia `Drukuj: Pozycja elementu menu kontekstowego edytora` .
 
-Numery wierszy na wydruku są wyrównywane z numerami wierszy w edytorze, niezależnie od tego, czy są one widoczne, czy nie. Jeśli więc omawiasz wiersz kodu o numerze 1145 w przeglądzie kodu i otworzysz plik, aby go zmienić, wpisując `Ctrl+G` a potem 1145 `[Wejdź]` umieści kursor bezpośrednio na danym wierszu kodu.
+Numery wierszy na wydruku są wyrównywane z numerami wierszy w edytorze, niezależnie od tego, czy są one widoczne, czy nie. Jeśli więc omawiasz wiersz kodu o numerze 1145 w przeglądzie kodu i otworzysz plik, aby go zmienić, wpisanie `Ctrl + G`, a następnie 1145 `[Enter]` umieści kursor bezpośrednio na danym wierszu kodu.
 
 ## Drukowanie pliku bez otwierania go
 
-Aby wydrukować plik inny niż aktywny dokument, znajdź go w okienku EKSPLORATOR i kliknij prawym przyciskiem myszy. W menu kontekstowym pliku `Drukować` zawsze pojawia się u góry menu lub w jego pobliżu. Spowoduje to wydrukowanie całego pliku.
+Aby wydrukować plik inny niż aktywny dokument, znajdź go w okienku EKSPLORATOR i kliknij prawym przyciskiem myszy. W menu kontekstowym pliku `polecenie Drukuj` zawsze pojawia się w górnej części menu lub w jego pobliżu. Spowoduje to wydrukowanie całego pliku.
 
 ## Drukowanie wszystkich plików w folderze
 
-Jeśli naciśniesz przycisk `F1` i wpisz `Drukuj folder` Przekonasz się, że możesz wydrukować wszystkie pliki do wydrukowania w folderze zawierającym aktywny dokument. Tworzone jest pojedyncze zadanie drukowania, w którym wszystkie pliki są oddzielone nagłówkami z ich nazwami.
+Jeśli naciśniesz `F1` i wpiszesz `folder wydruku,` przekonasz się, że możesz wydrukować wszystkie pliki do wydrukowania w folderze zawierającym aktywny dokument. Tworzone jest pojedyncze zadanie drukowania, w którym wszystkie pliki są oddzielone nagłówkami z ich nazwami.
 
 <a name="2"></a>
 
@@ -55,33 +56,33 @@ Większość z tych ustawień dostosowuje wrażenia użytkownika (ikona, lokaliz
 
 Poniżej znajduje się lista dostępnych nazw ustawień, które pojawiają się w pliku konfiguracyjnym.
 
-* 'print.alternateBrowser' : włącz/wyłącz alternatywną przeglądarkę
-* 'print.browserPath' : ścieżka do przeglądarki internetowej
-* 'print.colourScheme' : arkusz stylów używany do kolorowania składni
-* 'print.editorContextMenuItemPosition' : pozycja 'Drukuj' w menu kontekstowym edytora
-* 'print.editorTitleMenuButton' : pokaż przycisk drukowania w menu tytułu edytora
-* 'print.fontSize' : rozmiar czcionki (opcje od 6 do 13 pkt)
-* 'print.formatMarkdown' : renderuj Markdown jako stylizowany kod HTML podczas drukowania
-* 'print.lineNumbers' : wł., wył. lub dziedzicz (z edytora)
-* 'print.lineSpacing' : pojedyncze, półtorej linii lub podwójnie odstępne
-* 'print.printAndClose' : po wydrukowaniu zamknij przeglądarkę
-* 'print.folder.include': wzorzec plików do dołączenia. Pusty pasuje do wszystkiego.
-* 'print.folder.exclude': wzorce do wykluczenia
-* 'print.folder.maxFiles': maksymalna liczba plików, dla których zawartość jest renderowana podczas drukowania folderu
-* 'print.folder.maxLines': pliki zawierające więcej wierszy niż ten próg zostaną zignorowane
-* "print.logLevel": kontroluje poziom szczegółowości wchodzący do pliku dziennika
-* "print.filepathAsDocumentHeading": kontroluje użycie ścieżki pliku jako nagłówka na początku dokumentu
-* 'print.filepathAsDocumentTitle': kontroluje użycie ścieżki pliku jako tytułu dokumentu (używanego przez niektóre przeglądarki w nagłówku strony)
-* 'print.filepathHeadingForIndividuallyPrintedDocuments': określa, czy nagłówek ścieżki pliku pojawia się na początku indywidualnie drukowanych dokumentów
+- `print.alternateBrowser` : włącz/wyłącz alternatywną przeglądarkę
+- `print.browserPath` : ścieżka do przeglądarki internetowej
+- `print.colourScheme` : arkusz stylów używany do kolorowania składni
+- `print.editorContextMenuItemPosition` : pozycja ESC_CODESPAN_OPEN ESC_CODESPAN_CLOSE wydruku w menu kontekstowym edytora
+- `print.editorTitleMenuButton` : pokaż przycisk drukowania w menu tytułu edytora
+- `print.fontSize` : rozmiar czcionki (opcje od 6 do 13 pkt)
+- `print.formatMarkdown` : renderuj Markdown jako stylizowany kod HTML podczas drukowania
+- `print.lineNumbers` : wł., wyłącz lub dziedzicz (z edytora)
+- `print.lineSpacing` : pojedyncze, półtorej linii lub podwójnie odstępne
+- `print.printAndClose` : po wydrukowaniu zamknij przeglądarkę
+- `print.folder.include`: wzorzec dla plików do dołączenia. Pusty pasuje do wszystkiego.
+- `print.folder.exclude`: wzorce do wykluczenia
+- `print.folder.maxFiles`: maksymalna liczba plików, dla których zawartość jest renderowana podczas drukowania folderu
+- `print.folder.maxLines`: pliki zawierające więcej wierszy niż ten próg zostaną zignorowane
+- `print.logLevel`: kontroluje poziom szczegółowości pliku dziennika
+- `print.filepathAsDocumentHeading`: steruje użyciem ścieżki pliku jako nagłówka na początku dokumentu
+- `print.filepathAsDocumentTitle`: kontroluje użycie ścieżki pliku jako tytułu dokumentu (używanego przez niektóre przeglądarki w nagłówku strony)
+- `print.filepathHeadingForIndividuallyPrintedDocuments`: określa, czy nagłówek ścieżki pliku pojawia się na początku indywidualnie drukowanych dokumentów
 
 
 ## Dostosowywanie interfejsu użytkownika
 
-Można określić, czy ikona drukowania ma być wyświetlana na pasku narzędzi po uaktywnieniu okienka edytora. To ustawienie jest oznaczone etykietą `Przycisk menu tytułu edytora`.
+Można określić, czy ikona drukowania ma być wyświetlana na pasku narzędzi po uaktywnieniu okienka edytora. To ustawienie jest oznaczone `przycisku menu tytułu edytora`.
 
-Możesz kontrolować, czy pozycja menu &quot;Drukuj&quot; pojawia się na górze, na dole, czy nigdzie w menu kontekstowym za pomocą przycisku `Pozycja elementu menu kontekstowego edytora` ustawienie.
+Możesz kontrolować, czy element menu &quot;Drukuj&quot; pojawia się na górze, na dole, czy nigdzie w menu kontekstowym, korzystając z ustawienia ESC_CODESPAN_CLOSE pozycji menu kontekstowego edytora ESC_CODESPAN_OPEN.
 
-Kiedy `Drukuj i zamykaj` jest zaznaczone, drukowanie czegoś automatycznie otworzy okno dialogowe Drukuj przeglądarki, a następnie automatycznie zamknie przeglądarkę po wydrukowaniu lub anulowaniu. Wyłączenie tej opcji spowoduje otwarcie przeglądarki z wyrenderowanym dokumentem gotowym do inspekcji. Jeśli następnie ręcznie otworzysz okno dialogowe Drukuj, wydrukowanie lub anulowanie go nie spowoduje zamknięcia przeglądarki.
+Po zaznaczeniu ustawienia `Drukuj i zamknij` drukowanie spowoduje automatyczne otwarcie okna dialogowego Drukuj przeglądarki, a następnie automatyczne zamknięcie przeglądarki po wydrukowaniu lub anulowaniu. Wyłączenie tej opcji spowoduje otwarcie przeglądarki z wyrenderowanym dokumentem gotowym do inspekcji. Jeśli następnie ręcznie otworzysz okno dialogowe Drukuj, wydrukowanie lub anulowanie go nie spowoduje zamknięcia przeglądarki.
 
 ## Używanie określonej przeglądarki do drukowania
 
@@ -91,7 +92,7 @@ Domyślnie drukowanie odbywa się przy użyciu domyślnej przeglądarki. Jednak 
 
 Aby umożliwić drukowanie przy użyciu przeglądarki, która nie jest przeglądarką domyślną, można określić ścieżkę do alternatywnej przeglądarki, a także zaznaczyć pole wyboru umożliwiające włączanie i wyłączanie tej przeglądarki bez utraty ścieżki.
 
-Te ustawienia są oznaczone etykietą `Ścieżka przeglądarki` i `Alternatywna przeglądarka` odpowiednio.
+Ustawienia te są oznaczone odpowiednio `ESC_CODESPAN_CLOSE Ścieżka przeglądarki i ESC_CODESPAN_OPEN` alternatywnej przeglądarki.
 
 Ścieżka do alternatywnej przeglądarki jest automatycznie cytowana w systemie Windows, a na platformach opartych na systemie Unix spacje są cytowane. Niestety jest to niekompatybilne z dostarczaniem opcji wiersza poleceń.
 
@@ -99,7 +100,7 @@ Jeśli musisz podać opcje wiersza polecenia, utwórz plik wsadowy (lub plik skr
 
 ## Drukowanie kodu źródłowego
 
-Za pomocą przycisku `Kolorystyka` Można określić schemat kolorów używany do kolorowania składni. Wybór jest ograniczony do jasnych motywów, ponieważ drukarki używają białego papieru. 
+Korzystając z ustawienia ESC_CODESPAN_CLOSE schematu kolorów ESC_CODESPAN_OPEN, można określić schemat kolorów używany do kolorowania składni. Wybór jest ograniczony do jasnych motywów, ponieważ drukarki używają białego papieru. 
 
 Jeśli drukowany jest aktywny dokument i istnieje zaznaczenie wielowierszowe, drukowane jest tylko zaznaczenie.
 
@@ -107,13 +108,13 @@ Jeśli drukowany jest aktywny dokument i istnieje zaznaczenie wielowierszowe, dr
 
 Krój pisma jest określany przez ustawienia edytora VS Code. Jeśli zobaczysz Fira Code na ekranie, zostanie on wydrukowany. 
 
-Ten _rozmiar_ drukowanego tekstu jest ustawieniem Drukuj, ponieważ rozmiar, który najlepiej sprawdza się na ekranie, może nie być rozmiarem, który najlepiej sprawdza się na papierze. 
+ESC_EM_OPEN ESC_EM_CLOSE rozmiaru drukowanego tekstu jest ustawieniem Drukuj, ponieważ rozmiar, który najlepiej sprawdza się na ekranie, może nie być rozmiarem, który najlepiej sprawdza się na papierze. 
 
-Jeśli zastanawiasz się, dlaczego nazywamy to krojem pisma, a nie czcionką, to dlatego, że czcionka to konkretny krój pisma w określonym rozmiarze i obróbce. &quot;12pt Times italic&quot; to czcionka. &quot;Times&quot; to krój pisma. Nie pomaga to, że Windows Font Picker (który _Czy_ wybierz czcionkę, musisz określić krój pisma, rozmiar i obróbkę) błędnie oznacza krój pisma jako &quot;Czcionka&quot;.
+Jeśli zastanawiasz się, dlaczego nazywamy to krojem pisma, a nie czcionką, to dlatego, że czcionka to konkretny krój pisma w określonym rozmiarze i obróbce. &quot;12pt Times italic&quot; to czcionka. &quot;Times&quot; to krój pisma. Nie pomaga to, że Próbnik czcionek systemu Windows (który _robi_ wybrać czcionki, musisz określić krój pisma, rozmiar i obróbkę) błędnie oznacza krój pisma jako &quot;Czcionka&quot;.
 
 ## Drukowanie znaczników Markdown
 
-Prawdopodobnie chcesz, aby zadania drukowania Markdown były renderowane i stylizowane, i jest to zachowanie domyślne. Jeśli chcesz wydrukować Markdown jako kod źródłowy, możesz odznaczyć to ustawienie `Wydruk: Renderowanie Markdown` .
+Prawdopodobnie chcesz, aby zadania drukowania Markdown były renderowane i stylizowane, i jest to zachowanie domyślne. Jeśli chcesz wydrukować Markdown jako kod źródłowy, możesz odznaczyć ustawienie `Drukuj: Renderuj Markdown` .
 
 ### Kolorystyka
 
@@ -127,8 +128,8 @@ Do drukowania kodu źródłowego arkusze stylów są dołączone do zestawu i mo
 
 ### Stosowanie plików CSS do dokumentu języka Markdown
 
-* Tag linku do arkusza stylów można osadzić bezpośrednio w języku Markdown. Jest to specyficzne dla dokumentu.  
-* Istnieje ustawienie o nazwie "markdown.styles". To jest lista adresów URL. Zarówno wbudowany podgląd Markdown, jak i Drukuj będą honorować tę listę. Można użyć bezwzględnych adresów URL, względnych adresów URL obszaru roboczego lub względnych adresów URL dokumentów, jak pokazano w poniższym przykładzie.
+- Tag linku do arkusza stylów można osadzić bezpośrednio w języku Markdown. Jest to specyficzne dla dokumentu.  
+- Istnieje ustawienie o nazwie `markdown.styles`. To jest lista adresów URL. Zarówno wbudowany podgląd Markdown, jak i Drukuj będą honorować tę listę. Można użyć bezwzględnych adresów URL, względnych adresów URL obszaru roboczego lub względnych adresów URL dokumentów, jak pokazano w poniższym przykładzie.
 
 
 ```json
@@ -143,10 +144,10 @@ Względne adresy URL obszaru roboczego to najlepszy sposób udostępniania zasob
 
 ### Kojarzenie stylu z językiem Markdown
 
-Mapowanie z Markdown do wygenerowanego kodu HTML jest oczywiste. Tabele stają się `stół`, `Th` i `Td` pierwiastki. Nagłówki są `H1` do `H9`. Akapity są `P` elementy, punktory i numery są `Ul` i `Ol` pierwiastki. 
+Mapowanie z Markdown do wygenerowanego kodu HTML jest oczywiste. Tabele stają się `ESC_CODESPAN_CLOSE tabeli, ESC_CODESPAN_OPEN` i `td` elementów. Pozycje są `H1` do `H9`. Akapity są `P` elementów, punktory i numery są `ul` i `starych` elementów. 
 
 
-Nie zapominaj, że możesz osadzić HTML w Markdown, więc nic nie stoi na przeszkodzie, abyś używał `Div` lub `piędź` , aby zastosować klasę CSS do bloku lub przebiegu języka Markdown.
+Nie zapominaj, że możesz osadzić HTML w Markdown, więc nic nie stoi na przeszkodzie, abyś użył `div` lub `span` zastosować klasę CSS do bloku lub przebiegu Markdown.
 
 ## Serwer WWW
 
@@ -190,8 +191,8 @@ Niestety, rozszerzenia Markdown nie są zwykle skonfigurowane do użytku zdalneg
 
 Jeśli Twoja potrzeba jest pilna, możesz samodzielnie załatać rozszerzenia. 
 
-1. Znajdź rozszerzenia, w których są zainstalowane na stacji roboczej w "~/.vscode/extensions" (w systemie Windows zastąp "~" ciąg "%userprofile%")
-2. Edytuj pliki "package.json" dla rozszerzeń języka Markdown, których chcesz używać na hostach zdalnych. Dodaj atrybut "extensionKind" jako atrybut poziomu głównego. 
+1. Znajdź rozszerzenia, w których są zainstalowane na stacji roboczej w `~/.vscode/extensions` (w systemie Windows zastąp `%userprofile%` zamiast `~`)
+2. Edytuj pliki `package.json` dla rozszerzeń języka Markdown, których chcesz używać na hostach zdalnych. Dodaj `extensionKind` jako atrybut poziomu głównego. 
 3. Po edytowaniu wszystkich rozszerzeń języka Markdown uruchom ponownie program VS Code.
 4. Zainstaluj rozszerzenie na hoście zdalnym i popraw rozszerzenie na hoście zdalnym w ten sam sposób.
 
@@ -220,15 +221,15 @@ W związku z tym, jeśli chcesz renderować drukowanie dla określonego formatu,
 
 ## Warunki wstępne
 
-* Zacznij od upewnienia się, że możesz wydrukować stronę internetową z przeglądarki.
-* Użytkownik, który jest uruchamiany w programie VS Code, musi mieć możliwość ustanowienia gniazda nasłuchiwania.
+- Zacznij od upewnienia się, że możesz wydrukować stronę internetową z przeglądarki.
+- Użytkownik, który jest uruchamiany w programie VS Code, musi mieć możliwość ustanowienia gniazda nasłuchiwania.
 
 
 ## Kłopoty z pierwszym uruchomieniem
 
-* Wygląda na to, że nic się nie dzieje — uruchom ponownie program VS Code.
-* Przeglądarka uruchamia się, ale strona się nie ładuje — sprawdź uprawnienia sieciowe.
-* Przeglądarka wyświetla komunikat o błędzie informujący o tym, że nie można odnaleźć pliku CSS — zainstalowano go z pliku VSIX, który nie został przez nas przygotowany. Pobierz [oficjalny pakiet](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print) i spróbuj ponownie.
+- Wygląda na to, że nic się nie dzieje — uruchom ponownie program VS Code.
+- Przeglądarka uruchamia się, ale strona się nie ładuje — sprawdź uprawnienia sieciowe.
+- Przeglądarka wyświetla komunikat o błędzie informujący o tym, że nie można odnaleźć pliku CSS — zainstalowano go z pliku VSIX, który nie został przez nas przygotowany. Pobierz [oficjalny pakiet](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print) i spróbuj ponownie.
 
 
 Jeśli coś jest nie tak lub masz pomysł na ulepszenie, zapraszamy do zarejestrowania problemu w repozytorium GitHub.
@@ -241,26 +242,26 @@ Używana przeglądarka będzie miała wpływ na Twoje wrażenia.
 
 Aby uzyskać najlepsze wyniki drukowania, zainstaluj przeglądarkę opartą na Chromium lub Firefox. Jeśli nie chcesz, aby była to przeglądarka domyślna, skorzystaj z ustawień przeglądarki alternatywnej. **W momencie wydania tej wersji problemy z routingiem poleceń powodowały, że drukowanie ze zdalnych obszarów roboczych wracało do drukarki domyślnej. Pełna obsługa zostanie przywrócona tak szybko, jak to możliwe.**
 
-Wiadomo, że poniższe elementy działają dobrze.* Odważny
-* Chrom
-* Chrom
-* Brzeg
-* Przeglądarka Firefox
+Wiadomo, że poniższe elementy działają dobrze.- Odważny
+- Chrom
+- Chrom
+- Brzeg
+- Przeglądarka Firefox
 
 
 ### NIE zaleca się drukowania
 
-* Edge Classic nie jest już obsługiwany.
-* Przeglądarka Internet Explorer nie jest obsługiwana.
+- Edge Classic nie jest już obsługiwany.
+- Przeglądarka Internet Explorer nie jest obsługiwana.
 
 
 ## Rozszerzenia języka Markdown i komunikacja zdalna
 
-Aby korzystać z funkcji Drukuj na zdalnym hoście, należy ją zainstalować **na zdalnym hoście**. 
+Aby korzystać z funkcji Drukuj z hostem zdalnym, należy zainstalować ją **na** hosta zdalnego. 
 
-Aby uzyskać korzyści z rozszerzenia Markdown podczas drukowania dokumentu z hosta zdalnego, rozszerzenie Markdown musi być skompilowane przy użyciu `extensionKind (rodzaj rozszerzenia)` z `obszar roboczy` _i_ Musi być zainstalowany na zdalnym hoście. 
+Aby uzyskać korzyści z rozszerzenia Markdown podczas drukowania dokumentu z hosta zdalnego, rozszerzenie Markdown musi być skompilowane przy użyciu `extensionKind` ESC_CODESPAN_OPEN ESC_CODESPAN_CLOSE _obszaru roboczego i_ musi być zainstalowane na hoście zdalnym. 
 
-Większość takich rozszerzeń nie jest przeznaczona dla `obszar roboczy`. Można je trywialnie naprawić, modyfikując ich `package.json`. Niestety ta ręczna łatka prawdopodobnie zostanie utracona za każdym razem, gdy rozszerzenie zostanie zaktualizowane, więc powinieneś zgłosić problem z autorem rozszerzeń, które łatasz.
+Większość takich rozszerzeń nie jest tworzona dla `ESC_CODESPAN_CLOSE obszaru roboczego. Można je trywialnie naprawić, modyfikując ich ESC_CODESPAN_OPEN package.json`. Niestety ta ręczna łatka prawdopodobnie zostanie utracona za każdym razem, gdy rozszerzenie zostanie zaktualizowane, więc powinieneś zgłosić problem z autorem rozszerzeń, które łatasz.
 
 ## Alternatywna przeglądarka
 
@@ -274,14 +275,14 @@ Zarówno automatyczne cytowanie, jak i zmiana znaczenia spacji są niezgodne z u
 
 Chrome może zachowywać drukarkę, rozmiar papieru i wybrane marginesy między zadaniami drukowania. Niektóre opcje wiersza poleceń Chrome powodują zgłaszanie błędów, nawet jeśli drukowanie się powiedzie. 
 
-Niektóre wtyczki Chrome zakłócają stylizację zadań drukowania. Chociaż możliwe jest tłumienie wtyczek za pomocą `--wyłącz-wtyczki` to nie działa, gdy istnieje już uruchomiona instancja Chrome. Ten `--Incognito` switch pomija wtyczki, gdy jest uruchomiona instancja, ale ma własne problemy.
+Niektóre wtyczki Chrome zakłócają stylizację zadań drukowania. Chociaż możliwe jest pomijanie wtyczek za pomocą `--disable-plugins` nie działa, gdy istnieje już uruchomiona instancja Chrome. Przełącznik ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN --incognito pomija wtyczki, gdy jest uruchomiona instancja, ale ma własne problemy.
 
 ## Zgłaszanie problemu
 
-Je┼¢li ty _wciąż_ nie można uruchomić funkcji Drukuj, [zgłosić problem w repozytorium](https://github.com/PDConSec/vsc-print/issues). Postaramy się Ci pomóc.
+Jeśli nadal ESC_EM_OPEN ESC_EM_CLOSE nie możesz uruchomić funkcji Drukuj, [zgłosić problem w repozytorium](https://github.com/PDConSec/vsc-print/issues). Postaramy się Ci pomóc.
 
 Możemy poprosić Cię o zwiększenie poziomu rejestrowania, odtworzenie problemu, a następnie przesłanie nam dziennika.
 
 ### Wyrąb
 
-Ustaw poziom rejestrowania za pomocą przycisku `Wydrukować: Poziom dziennika` ustawienie. Domyślnie jest to `błąd` (minimalne rejestrowanie), ale możesz go maksymalnie obrócić do `debugować` który jest bardzo szczegółowy, a nawet `głupi` który będzie nawet rejestrował wywołania do modułu odśmiecania pamięci.
+Ustaw poziom rejestrowania za pomocą ustawienia ESC_CODESPAN_CLOSE `Drukuj: Poziom dziennika. Domyślnie jest to` `błędów (minimalne rejestrowanie), ale możesz to obrócić do ESC_CODESPAN_OPEN debugowania`, który jest bardzo szczegółowy, a nawet `głupi`, który będzie nawet rejestrował wywołania do modułu odśmiecania pamięci.

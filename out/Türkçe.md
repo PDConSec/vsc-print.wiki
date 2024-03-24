@@ -1,8 +1,9 @@
-1. [Genel kullanım] (#1)
-2. [Kurulumunuzu özelleştirme] (#2)
-3. [İndirim] (#3)
-4. [İşlenen diğer formatları yazdırma] (#4)
-5. [Sorun Giderme] (#5)
+1. ESC_LINK_OPEN İzE ESC_LINK_CLOSE ESC_LINK_SPLIT genel kullanım
+2. ESC_LINK_OPEN IzI ESC_LINK_CLOSE ESC_LINK_SPLIT kurulumunuzu özelleştirme
+3. [Markdown](Ó3)
+	1. Altöğe
+4. ESC_LINK_OPEN IzQ ESC_LINK_CLOSE ESC_LINK_SPLIT oluşturulan diğer formatları yazdırma
+5. ESC_LINK_OPEN IzU ESC_LINK_CLOSE ESC_LINK_SPLIT Sorun Giderme
 
 
 <a name="1"></a>
@@ -11,20 +12,20 @@
 
 Yazdırmanın birkaç yolu vardır.
 
-* Etkin belgeyi simge veya bağlam menüsü ile yazdırabilirsiniz.
-* Etkin belgeden bir seçimi simge veya bağlam menüsü ile yazdırabilirsiniz.
-* Bir veya daha fazla dosyayı doğrudan dosya gezgini panelinden, bir klasör, dosya veya çoklu dosya seçimindeki bağlam menüsünden yazdırabilirsiniz.
-* Dosyalar, dosya yollarıyla adlandırılabilir. Başlık belgede görünmez, ancak bazı tarayıcılar tarafından başlıklarda kullanılabilir.
-  - Aşağıdaki formatlar arasından seçim yapabilirsiniz. 
-      - Yol yok
-      - Kısaltılmış ('D:\...\containing-folder\file.ext' gibi)
-      - Çalışma alanı göreli 
-* Dosyalar, dosya yollarının belgenin başında başlık olarak görünmesini sağlayabilir.
-  - Bir ayar, göreli veya mutlak dosya yollarının kullanılıp kullanılmayacağını belirler.
-  - Çalışma alanı olmayan dosyalar her zaman mutlak kullanır.
-  - Mutlak yollar, kullanıcının ana dizininin içindeyken yaklaşık işaretlerine dönüştürülür.
-* Bir ayar, tek tek yazdırılan dosyaların başında bir dosya yolu başlığının görünüp görünmeyeceğini belirler.
-* Dışlama listeleri hem klasör hem de dosya seçimleri için geçerlidir. Bunların amacı, yazdırılamayan ikili dosyaları yok saymaktır.
+- Etkin belgeyi simge veya bağlam menüsü ile yazdırabilirsiniz.
+- Etkin belgeden bir seçimi simge veya bağlam menüsü ile yazdırabilirsiniz.
+- Bir veya daha fazla dosyayı doğrudan dosya gezgini panelinden, bir klasör, dosya veya çoklu dosya seçimindeki bağlam menüsünden yazdırabilirsiniz.
+- Dosyalar, dosya yollarıyla adlandırılabilir. Başlık belgede görünmez, ancak bazı tarayıcılar tarafından başlıklarda kullanılabilir.
+	- Aşağıdaki formatlar arasından seçim yapabilirsiniz. 
+		- Yol yok
+		- Kısaltılmış (`D:\...\containing-folder\file.ext` gibi)
+		- Çalışma alanına göre
+- Dosyalar, dosya yollarının belgenin başında başlık olarak görünmesini sağlayabilir.
+	- Bir ayar, göreli veya mutlak dosya yollarının kullanılıp kullanılmayacağını belirler.
+	- Çalışma alanı olmayan dosyalar her zaman mutlak kullanır.
+	- Mutlak yollar, kullanıcının ana dizininin içindeyken yaklaşık işaretlerine dönüştürülür.
+- Bir ayar, tek tek yazdırılan dosyaların başında bir dosya yolu başlığının görünüp görünmeyeceğini belirler.
+- Dışlama listeleri hem klasör hem de dosya seçimleri için geçerlidir. Bunların amacı, yazdırılamayan ikili dosyaları yok saymaktır.
 
 
 Markdown belgeleri oluşturulabilir ve stillendirilebilir. Bu, Markdown bölümünde ayrıntılı olarak açıklanmıştır.
@@ -35,17 +36,17 @@ Etkin belgeyi yazdırmak için, belge sekmelerinin sağındaki yazıcı simgesin
 
 ## Etkin belgede bir seçimi yazdırma
 
-Etkin belgede çok satırlı bir metin bloğu seçin. Ardından, belge sekmelerinin sağındaki yazıcı simgesine tıklayın veya seçime sağ tıklayın ve `Yazdırmak` bağlam menüsünden. Bağlam menüsü göründüğünde, `Yazdırmak` ayara bağlı olarak üstte, altta veya hiçbir yerde (veya yakınında) görünür `Yazdır: Düzenleyici Bağlam Menüsü Öğe Konumu` .
+Etkin belgede çok satırlı bir metin bloğu seçin. Ardından, belge sekmelerinin sağındaki yazıcı simgesine tıklayın veya seçime sağ tıklayın ve bağlam menüsünden ESC_CODESPAN_CLOSE yazdır'`ı seçin. Bağlam menüsü göründüğünde, ESC_CODESPAN_OPEN Yazdır ayarına bağlı olarak üstte, altta veya hiçbir yerde  Print` görünür `Yazdır: Düzenleyici Bağlam Menüsü Öğesi Konum` .
 
-Çıktınızdaki satır numaraları, görünür olsun ya da olmasın, düzenleyicideki satır numaralarıyla hizalanır. Yani bir kod incelemesinde 1145 numaralı bir kod satırını tartışıyorsanız ve dosyayı değiştirmek için açarsanız, `Ctrl+G tuşları` ve sonra 1145 `[Giriş]` imlecinizi doğrudan söz konusu kod satırına getirecektir.
+Çıktınızdaki satır numaraları, görünür olsun ya da olmasın, düzenleyicideki satır numaralarıyla hizalanır. Bu nedenle, bir kod incelemesinde 1145 numaralı bir kod satırını tartışıyorsanız ve dosyayı değiştirmek için açarsanız, ESC_CODESPAN_CLOSE Ctrl+G tuşlarına `ve ardından 1145 ESC_CODESPAN_OPEN [Enter]` yazmak, imlecinizi doğrudan söz konusu kod satırına getirecektir.
 
 ## Dosyayı açmadan yazdırma
 
-Etkin belgeden başka bir dosya yazdırmak için, dosyayı EXPLORER bölmesinde bulun ve üzerine sağ tıklayın. Dosya bağlam menüsünde `Yazdırmak` her zaman menünün üst kısmında veya yakınında görünür. Bu, dosyanın tamamını yazdırır.
+Etkin belgeden başka bir dosya yazdırmak için, dosyayı EXPLORER bölmesinde bulun ve üzerine sağ tıklayın. Dosya bağlam menüsünde `Yazdır` her zaman menünün üst kısmında veya yakınında görünür. Bu, dosyanın tamamını yazdırır.
 
 ## Bir klasördeki tüm dosyaları yazdırma
 
-tuşuna basarsanız `F1 Turnuvası` ve yazın `Klasörü Yazdır` Etkin belgeyi içeren klasördeki tüm yazdırılabilir dosyaları yazdırabileceğinizi göreceksiniz. Tüm dosyaların adlarını gösteren başlıklarla ayrıldığı tek bir yazdırma işi oluşturulur.
+`F1` tuşuna basar ve `klasörü yazdır` yazarsanız, etkin belgeyi içeren klasördeki tüm yazdırılabilir dosyaları yazdırabileceğinizi göreceksiniz. Tüm dosyaların adlarını gösteren başlıklarla ayrıldığı tek bir yazdırma işi oluşturulur.
 
 <a name="2"></a>
 
@@ -55,43 +56,43 @@ Bu ayarların çoğu kullanıcı deneyimini özelleştirir (simge, menü konumu 
 
 Yapılandırma dosyasında göründükleri şekliyle kullanılabilir ayar adlarının listesi aşağıda verilmiştir.
 
-* 'print.alternateBrowser': alternatif bir tarayıcıyı etkinleştirin/devre dışı bırakın
-* 'print.browserPath': bir web tarayıcısının yolu
-* 'print.colourScheme' : sözdizimini renklendirmek için kullanılan stil sayfası
-* 'print.editorContextMenuItemPosition' : düzenleyici bağlam menüsündeki 'Yazdır' konumu
-* 'print.editorTitleMenuButton' : editör başlık menüsünde yazdır düğmesini göster
-* 'print.fontSize' : yazı tipi boyutu (6 ila 13 punto arası seçenekler)
-* 'print.formatMarkdown': yazdırırken Markdown'ı stillendirilmiş HTML olarak işle
-* 'print.lineNumbers': açık, kapalı veya devral (düzenleyiciden)
-* 'print.lineSpacing' : tek, bir buçuk satır veya çift aralıklı
-* 'print.printAndClose' : yazdırdıktan sonra tarayıcıyı kapatın
-* 'print.folder.include': eklenecek dosyalar için desen. Boş her şeyle eşleşir.
-* 'print.folder.exclude': hariç tutulacak desenler
-* 'print.folder.maxFiles': bir klasör yazdırılırken içeriğin oluşturulduğu maksimum dosya sayısı
-* 'print.folder.maxLines': Bu eşikten daha fazla satır içeren dosyalar yok sayılır
-* 'print.logLevel': günlük dosyasına giren ayrıntı düzeyini kontrol eder
-* 'print.filepathAsDocumentHeading': dosya yolunun belgenin başında başlık olarak kullanımını kontrol eder
-* 'print.filepathAsDocumentTitle': dosya yolunun belge başlığı olarak kullanımını kontrol eder (bazı tarayıcılar tarafından sayfa başlığında kullanılır)
-* 'print.filepathHeadingForIndividuallyPrintedDocuments': dosya yolu başlığının tek tek yazdırılan belgelerin başında görünüp görünmeyeceğini kontrol eder
+- print.alternateBrowser ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN : alternatif bir tarayıcıyı etkinleştirin/devre dışı bırakın
+- `print.browserPath` : bir web tarayıcısının yolu
+- `print.colourScheme` : renklendirme sözdizimi için kullanılan stil sayfası
+- `print.editorContextMenuItemPosition` : düzenleyici bağlam menüsünde `Print`'nin konumu
+- print.editorTitleMenuButton ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN: düzenleyici başlık menüsünde yazdır düğmesini göster
+- `print.fontSize` : yazı tipi boyutu (6 ila 13 punto arası seçenekler)
+- `print.formatMarkdown`: yazdırırken Markdown'ı stilize HTML olarak işle
+- `print.lineNumbers` : açık, kapalı veya devral (düzenleyiciden)
+- `print.lineSpacing` : tek, bir buçuk satır veya çift aralıklı
+- print.printAndClose ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN : yazdırdıktan sonra tarayıcıyı kapatın
+- `print.folder.include`: eklenecek dosyalar için desen. Boş her şeyle eşleşir.
+- `print.folder.exclude`: hariç tutulacak desenler
+- `print.folder.maxFiles`: bir klasör yazdırılırken içeriğin oluşturulduğu maksimum dosya sayısı
+- `print.folder.maxLines`: Bu eşikten daha fazla satır içeren dosyalar yok sayılır
+- `print.logLevel`: günlük dosyasına giren ayrıntı düzeyini kontrol eder
+- `print.filepathAsDocumentHeading`: dosya yolunun belgenin başında başlık olarak kullanımını kontrol eder
+- `print.filepathAsDocumentTitle`: dosya yolunun belge başlığı olarak kullanımını kontrol eder (bazı tarayıcılar tarafından sayfa başlığında kullanılır)
+- print.filepathHeadingForIndividuallyPrintedDocuments ESC_CODESPAN_OPEN ESC_CODESPAN_CLOSE: dosya yolu başlığının tek tek yazdırılan belgelerin başında görünüp görünmeyeceğini denetler
 
 
 ## Kullanıcı arayüzünü özelleştirme
 
-Düzenleyici bölmesine odaklandığınızda yazdırma simgesinin araç çubuğunda görünüp görünmeyeceğini denetleyebilirsiniz. Bu ayar etiketlenmiştir `Editör Başlığı Menü Butonu`.
+Düzenleyici bölmesine odaklandığınızda yazdırma simgesinin araç çubuğunda görünüp görünmeyeceğini denetleyebilirsiniz. Bu ayar, Editör Başlığı Menü Düğmesi ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN etiketlenmiştir.
 
-&quot;Yazdır&quot; menü öğesinin bağlam menülerinde üstte, altta veya hiçbir yerde görünüp görünmediğini kontrol edebilirsiniz. `Düzenleyici Bağlam Menüsü Öğe Konumu` ayar.
+`Editor Bağlam Menüsü Öğesi Konum` ayarını kullanarak &quot;Yazdır&quot; menü öğesinin bağlam menülerinin üstünde mi, altında mı yoksa hiçbir yerde mi görüneceğini kontrol edebilirsiniz.
 
-Ne zaman `Yazdır ve Kapat` ayarı işaretliyse, bir şey yazdırmak otomatik olarak tarayıcının Yazdır iletişim kutusunu açar ve yazdırdıktan veya iptal ettikten sonra tarayıcıyı otomatik olarak kapatır. Bunu kapatmak, tarayıcıyı işlenen belgenin incelemeye hazır olduğu şekilde açacaktır. Daha sonra Yazdır iletişim kutusunu manuel olarak açarsanız, yazdırdığınızda veya iptal ettiğinizde tarayıcı kapanmaz.
+`Yazdır ve Kapat` ayarı işaretlendiğinde, bir şey yazdırmak otomatik olarak tarayıcının Yazdır iletişim kutusunu açar ve yazdırdıktan veya iptal ettikten sonra tarayıcıyı otomatik olarak kapatır. Bunu kapatmak, tarayıcıyı işlenen belgenin incelemeye hazır olduğu şekilde açacaktır. Daha sonra Yazdır iletişim kutusunu manuel olarak açarsanız, yazdırdığınızda veya iptal ettiğinizde tarayıcı kapanmaz.
 
 ## Yazdırmak için belirli bir tarayıcıyı kullanma
 
-**Bu sürümün yayınlandığı sırada, komut yönlendirmeyle ilgili sorunlar, uzak çalışma alanlarından yazdırmanın varsayılan yazıcıyı kullanmaya geri dönmesine neden oluyordu. Tam hizmet mümkün olan en kısa sürede geri yüklenecektir.**
+**Bu sürümün yayınlandığı sırada, komut yönlendirmeyle ilgili sorunlar uzak çalışma alanlarından yazdırmanın varsayılan yazıcıyı kullanmaya geri dönmesine neden oluyordu. Tam hizmet mümkün olan en kısa sürede geri yüklenecektir.**
 
 Varsayılan olarak, yazdırma işlemi varsayılan tarayıcınızı kullanır. Ancak, yazdırma en iyi Chromium'dan türetilmiş bir tarayıcıyla çalışır ve varsayılan tarayıcınızı değiştirmek mümkün veya istenmeyebilir. 
 
 Varsayılan tarayıcınız olmayan bir tarayıcı kullanarak yazdırmanıza izin vermek için, alternatif bir tarayıcının yolunu belirtebilirsiniz ve yolu kaybetmeden bunu açıp kapatmanıza olanak tanıyan bir onay kutusu da vardır.
 
-Bu ayarlar etiketlenmiştir `Tarayıcı Yolu` ve `Alternatif Tarayıcı` sırasıyla.
+Bu ayarlar sırasıyla Tarayıcı Yolu ESC_CODESPAN_CLOSE ve Alternatif Tarayıcı ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN ESC_CODESPAN_OPEN etiketlenir.
 
 Alternatif tarayıcının yolu Windows'ta otomatik olarak alıntılanır ve Unix tabanlı platformlarda boşluklardan kaçılır. Ne yazık ki bu, komut satırı seçenekleri sağlamakla uyumlu değildir.
 
@@ -99,7 +100,7 @@ Komut satırı seçenekleri sağlamanız gerekiyorsa, seçenekleri belirten bir 
 
 ## Kaynak kodunu yazdırma
 
-Kullanma `Renk Şeması` Ayarı Sözdizimi renklendirmesi için kullanılan renk şemasını belirleyebilirsiniz. Yazıcılar beyaz kağıt kullandığından seçenekler açık temalarla sınırlıdır. 
+`Renk Şeması` ayarını kullanarak, sözdizimi renklendirmesi için kullanılan renk şemasını belirleyebilirsiniz. Yazıcılar beyaz kağıt kullandığından seçenekler açık temalarla sınırlıdır. 
 
 Etkin belgeyi yazdırırsanız ve çok satırlı bir seçim varsa, yalnızca seçim yazdırılır.
 
@@ -107,13 +108,13 @@ Etkin belgeyi yazdırırsanız ve çok satırlı bir seçim varsa, yalnızca se�
 
 Yazı tipi, VS Code düzenleyici ayarları tarafından belirlenir. Ekranda Fira Kodu görürseniz, yazdırılacak olan budur. 
 
-bu _boyut_ yazdırılan metin boyutu bir Yazdır ayarıdır, çünkü ekranda en iyi çalışan boyut kağıt üzerinde en iyi çalışan boyut olmayabilir. 
+Yazdırılan metnin _boyutu_ bir Yazdır ayarıdır, çünkü ekranda en iyi çalışan boyut kağıt üzerinde en iyi çalışan boyut olmayabilir. 
 
-Buna neden yazı tipi değil de yazı tipi dediğimizi merak ediyorsanız, bunun nedeni yazı tipinin belirli bir boyut ve işlemde belirli bir yazı tipi olmasıdır. &quot;12pt Times italik&quot; bir yazı tipidir. &quot;Times&quot; bir yazı tipidir. Windows Yazı Tipi Seçici'nin (ki _yapar_ bir yazı tipi seçin, yazı tipini, boyutunu ve tedavisini belirtmeniz gerekir) yazı tipini &quot;Yazı Tipi&quot; olarak yanlış etiketler.
+Buna neden yazı tipi değil de yazı tipi dediğimizi merak ediyorsanız, bunun nedeni yazı tipinin belirli bir boyut ve işlemde belirli bir yazı tipi olmasıdır. &quot;12pt Times italik&quot; bir yazı tipidir. &quot;Times&quot; bir yazı tipidir. Windows Yazı Tipi Seçici'nin (_bir yazı tipi seçmesine_, yazı tipini, boyutunu ve tedavisini belirtmeniz gerekir) yazı tipini &quot;Yazı Tipi&quot; olarak yanlış etiketlemesine yardımcı olmaz.
 
 ## Markdown'ı Yazdırma
 
-Büyük olasılıkla Markdown yazdırma işlerinin işlenmesini ve stillendirilmesini istiyorsunuz ve bu varsayılan davranıştır. Markdown'ı kaynak kodu olarak yazdırmak istiyorsanız, ayarın işaretini kaldırabilirsiniz `Yazdır: Markdown'ı Oluştur` .
+Büyük olasılıkla Markdown yazdırma işlerinin işlenmesini ve stillendirilmesini istiyorsunuz ve bu varsayılan davranıştır. Markdown'ı kaynak kodu olarak yazdırmak istiyorsanız, Yazdır: Markdown'ı Oluştur ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN ayarın işaretini kaldırabilirsiniz.
 
 ### Renk şeması
 
@@ -127,8 +128,8 @@ Kaynak kodu yazdırma için, stil sayfaları paketlenmiştir ve bir listeden ada
 
 ### CSS dosyalarını Markdown belgesine uygulama
 
-* Stil sayfası bağlantı etiketini doğrudan Markdown'a gömebilirsiniz. Bu, belgeye özgüdür.  
-* 'markdown.styles' adlı bir ayar var. Bu, URL'lerin bir listesidir. Hem yerleşik Markdown önizlemesi hem de Yazdırma bu listeyi onurlandıracaktır. Aşağıdaki örnekte gösterildiği gibi mutlak URL'leri, çalışma alanına göre URL'leri veya belgeye göre URL'leri kullanabilirsiniz.
+- Stil sayfası bağlantı etiketini doğrudan Markdown'a gömebilirsiniz. Bu, belgeye özgüdür.  
+- `markdown.styles` adlı bir ayar var. Bu, URL'lerin bir listesidir. Hem yerleşik Markdown önizlemesi hem de Yazdırma bu listeyi onurlandıracaktır. Aşağıdaki örnekte gösterildiği gibi mutlak URL'leri, çalışma alanına göre URL'leri veya belgeye göre URL'leri kullanabilirsiniz.
 
 
 ```json
@@ -143,10 +144,10 @@ Kaynak kodu yazdırma için, stil sayfaları paketlenmiştir ve bir listeden ada
 
 ### Bir stili Markdown ile ilişkilendirme
 
-Markdown'dan oluşturulan HTML'ye eşleme açıktır. Tablolar olur `masa`, `lik` ve `Td` Öğe. Başlıklar `H1 Serisi` Hedef `H9 Serisi`. Paragraflar `P` öğeler, madde işaretleri ve sayılar `Ul` ve `ol` Öğe. 
+Markdown'dan oluşturulan HTML'ye eşleme açıktır. Tablolar, ESC_CODESPAN_CLOSE ve `ESC_CODESPAN_CLOSE öğeleri ESC_CODESPAN_OPEN ESC_CODESPAN_OPEN tablo` haline gelir. Başlıklar H1 ESC_CODESPAN_CLOSE `H9` ESC_CODESPAN_OPEN. Paragraflar `P` öğeleridir, madde işaretleri ve sayılar `ul` ve `ol` öğeleridir. 
 
 
-HTML&#39;yi Markdown&#39;a gömebileceğinizi unutmayın, böylece sizi kullanmaktan alıkoyan hiçbir şey yoktur `Div` veya `Span` bir CSS sınıfını bir bloğa veya Markdown çalıştırmasına uygulamak için.
+HTML&#39;yi Markdown&#39;a gömebileceğinizi unutmayın, bu nedenle bir CSS sınıfını bir Markdown bloğuna veya çalıştırmasına uygulamak için `div` veya `span` kullanmanızı engelleyen hiçbir şey yoktur.
 
 ## Web sunucusu
 
@@ -190,9 +191,9 @@ Ne yazık ki, Markdown uzantıları normalde uzaktan kullanım için yapılandı
 
 İhtiyacınız acilse, uzantıları kendiniz yamalayabilirsiniz. 
 
-1. İş istasyonunuzda yüklü oldukları uzantıları '~/.vscode/extensions' içinde bulun (Windows'ta '~' yerine '%userprofile%' kullanın)
-2. Uzak ana bilgisayarlarda kullanmak istediğiniz Markdown uzantıları için 'package.json' dosyalarını düzenleyin. 'extensionKind' özniteliğini kök düzeyi özniteliği olarak ekleyin. 
-3. Tüm Markdown uzantılarını düzenledikten sonra VS Code'u yeniden başlatın.
+1. ~/.vscode/extensions `~/.vscode/extensions` iş istasyonunuzda yüklü oldukları uzantıları bulun (Windows'ta `~` için %userprofile% ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN değiştirin)
+2. Uzak ana bilgisayarlarda kullanmak istediğiniz Markdown uzantıları için `package.json` dosyalarını düzenleyin. extensionKind ESC_CODESPAN_CLOSE ESC_CODESPAN_OPEN kök düzeyi özniteliği olarak ekleyin. 
+3. Tüm Markdown uzantılarını düzenledikten sonra VS Code&#39;u yeniden başlatın.
 4. Uzantıyı uzak ana bilgisayara yükleyin ve uzantıyı uzak ana bilgisayara aynı şekilde yamalayın.
 
 
@@ -220,15 +221,15 @@ Sonuç olarak, önizleme sağlayan bir uzantıya sahip olduğunuz belirli bir fo
 
 ## Önkoşullar
 
-* Tarayıcınızdan bir web sayfası yazdırabildiğinizden emin olarak başlayın.
-* VS Code'un çalıştığı kullanıcı bir dinleme yuvası oluşturabilmelidir.
+- Tarayıcınızdan bir web sayfası yazdırabildiğinizden emin olarak başlayın.
+- VS Code'un çalıştığı kullanıcı bir dinleme yuvası oluşturabilmelidir.
 
 
 ## İlk başlatma sorunları
 
-* Hiçbir şey olmuyor gibi görünüyor — VS Code'u yeniden başlatın.
-* Tarayıcı açılıyor ancak sayfa yüklenmiyor — ağ izinlerini kontrol edin.
-* Tarayıcı, bizim tarafımızdan hazırlanmamış bir VSIX'ten yüklediğiniz bir CSS dosyasını bulamamayla ilgili bir hata mesajı gösteriyor. [Resmi paketi](https://marketplace.visualstudio.com/items?itemName=pdconsec.vscode-print) alın ve tekrar deneyin.
+- Hiçbir şey olmuyor gibi görünüyor — VS Code'u yeniden başlatın.
+- Tarayıcı açılıyor ancak sayfa yüklenmiyor — ağ izinlerini kontrol edin.
+- Tarayıcı, bizim tarafımızdan hazırlanmamış bir VSIX&#39;ten yüklediğiniz bir CSS dosyasını bulamamayla ilgili bir hata mesajı gösteriyor. aHR0cHM6Ly9tYXJrZXRwbGFjZS52aXN1YWxzdHVkaW8uY29tL2l0ZW1zP2l0ZW1OYW1lPXBkY29uc2VjLnZzY29kZS1wcmludA ESC_LINK_CLOSE ESC_LINK_SPLIT ESC_LINK_OPEN resmi paketini alın ve tekrar deneyin.
 
 
 Başka bir sorun varsa veya bir iyileştirme fikriniz varsa, sizi GitHub deposunda bir sorun kaydetmeye davet ediyoruz.
@@ -239,32 +240,32 @@ Kullanılan tarayıcı deneyiminizi etkileyecektir.
 
 ### Yazdırma için önerilir
 
-En iyi yazdırma sonuçları için Chromium tabanlı bir tarayıcı veya Firefox yükleyin. Bunu varsayılan tarayıcınız yapmak istemiyorsanız, alternatif tarayıcı ayarlarından yararlanın. **Bu sürümün yayınlandığı sırada, komut yönlendirmeyle ilgili sorunlar, uzak çalışma alanlarından yazdırmanın varsayılan yazıcıyı kullanmaya geri dönmesine neden oluyordu. Tam hizmet mümkün olan en kısa sürede geri yüklenecektir.**
+En iyi yazdırma sonuçları için Chromium tabanlı bir tarayıcı veya Firefox yükleyin. Bunu varsayılan tarayıcınız yapmak istemiyorsanız, alternatif tarayıcı ayarlarından yararlanın. **Bu sürümün yayınlandığı sırada, komut yönlendirmeyle ilgili sorunlar uzak çalışma alanlarından yazdırmanın varsayılan yazıcıyı kullanmaya geri dönmesine neden oluyordu. Tam hizmet mümkün olan en kısa sürede geri yüklenecektir.**
 
-Aşağıdakilerin iyi çalıştığı bilinmektedir.* Cesur
-* Krom
-* Krom
-* Kenar
-* Firefox (Türkçe)
+Aşağıdakilerin iyi çalıştığı bilinmektedir.- Cesur
+- Krom
+- Krom
+- Kenar
+- Firefox (Türkçe)
 
 
 ### Yazdırma için önerilmez
 
-* Edge Classic artık desteklenmemektedir.
-* Internet Explorer desteklenmiyor.
+- Edge Classic artık desteklenmemektedir.
+- Internet Explorer desteklenmiyor.
 
 
 ## Markdown uzantıları ve uzaktan iletişim
 
-Yazdırma'yı uzak bir ana bilgisayarla kullanmak için yüklemeniz gerekir **Uzak ana bilgisayarda**. 
+Yazdırma özelliğini uzak bir ana bilgisayarla kullanmak için, **uzak ana bilgisayar** yüklemeniz gerekir. 
 
-Uzak bir ana bilgisayardan belge yazdırırken Markdown uzantısından yararlanmak için, Markdown uzantısının bir `extensionKind (uzantı türü)` in `çalışma alanı` _ve_ Uzak ana bilgisayara yüklenmesi gerekir. 
+Uzak bir ana bilgisayardan belge yazdırırken Markdown uzantısının avantajlarından yararlanmak için, Markdown uzantısının çalışma alanı ESC_CODESPAN_CLOSE _`ESC_CODESPAN_OPEN extensionKind` oluşturulmalı ve_ uzak ana bilgisayara yüklenmesi gerekir. 
 
-Bu tür uzantıların çoğu için oluşturulmamıştır. `çalışma alanı`. Değiştirilerek önemsiz bir şekilde düzeltilebilirler. `package.json`. Ne yazık ki, bu manuel yama, uzantı güncellendiğinde kaybolacaktır, bu nedenle yamaladığınız uzantıların yazarıyla bir sorun oluşturmalısınız.
+Bu tür uzantıların çoğu `çalışma alanı` için oluşturulmamıştır. `package.json` değiştirilerek önemsiz bir şekilde düzeltilebilirler. Ne yazık ki, bu manuel yama, uzantı güncellendiğinde kaybolacaktır, bu nedenle yamaladığınız uzantıların yazarıyla bir sorun oluşturmalısınız.
 
 ## Alternatif tarayıcı
 
-**Bu sürümün yayınlandığı sırada, komut yönlendirmeyle ilgili sorunlar, uzak çalışma alanlarından yazdırmanın varsayılan yazıcıyı kullanmaya geri dönmesine neden oluyordu. Tam hizmet mümkün olan en kısa sürede geri yüklenecektir.**
+**Bu sürümün yayınlandığı sırada, komut yönlendirmeyle ilgili sorunlar uzak çalışma alanlarından yazdırmanın varsayılan yazıcıyı kullanmaya geri dönmesine neden oluyordu. Tam hizmet mümkün olan en kısa sürede geri yüklenecektir.**
 
 Alternatif tarayıcı yolunda komut satırı seçenekleri sağlayamazsınız. Windows'ta, dosya veya klasör adlarında boşluk olması durumunda yolunuzun etrafına otomatik olarak tırnak işaretleri koyarız. Diğer platformlarda, boşluklar otomatik olarak kaçar.
 
@@ -274,14 +275,14 @@ Hem otomatik alıntı hem de boşluklardan kaçış, komut satırı seçenekleri
 
 Chrome, yazdırma işleri arasında yazıcı, kağıt boyutu ve kenar boşluğu seçimlerinizi koruyabilir. Bazı Chrome komut satırı seçenekleri, yazdırma başarılı olsa bile hataların bildirilmesine neden olur. 
 
-Bazı Chrome eklentileri, yazdırma işinin stilini engeller. Eklentileri bastırmak mümkün olsa da `--devre dışı bırak-eklentileri` bu, zaten çalışan bir Chrome örneği olduğunda çalışmaz. bu `--Gizli` Switch, çalışan bir örnek olduğunda eklentileri bastırır, ancak kendi sorunları vardır.
+Bazı Chrome eklentileri, yazdırma işinin stilini engeller. Eklentileri `--disable-plugins` ile bastırmak mümkün olsa da, Chrome&#39;un zaten çalışan bir örneği olduğunda bu çalışmaz. `--incognito` anahtarı, çalışan bir örnek olduğunda eklentileri bastırır, ancak kendi sorunları vardır.
 
 ## Sorun bildirme
 
-Eğer sen _hâlâ_ Print&#39;i çalıştıramıyorum, [Depoda bir sorun oluşturun](https://github.com/PDConSec/vsc-print/issues). Size yardımcı olmaya çalışacağız.
+Hala ESC_EM_OPEN ESC_EM_CLOSE Yazdır&#39;ı çalıştıramıyorsanız, [depoda bir sorun oluşturun](https://github.com/PDConSec/vsc-print/issues). Size yardımcı olmaya çalışacağız.
 
 Sizden günlük tutma seviyenizi yükseltmenizi, sorunu yeniden oluşturmanızı ve ardından günlüğü bize göndermenizi isteyebiliriz.
 
 ### Günlük tutmak
 
-ile günlüğe kaydetme düzeyini ayarlayın. `Yazdır: Günlük Düzeyi` ayar. Bu varsayılan olarak `hata` (minimum günlük kaydı) ancak sonuna kadar açabilirsiniz. `hata ayıklama` ki bu çok ayrıntılı, hatta `aptal` Bu, çöp toplayıcıya yapılan çağrıları bile günlüğe kaydeder.
+`Print: Log Level` ayarıyla günlük düzeyini ayarlayın. Bu, varsayılan olarak `hata` (minimum günlük kaydı) şeklindedir, ancak bunu çok ayrıntılı `hata ayıklama` veya hatta çöp toplayıcıya yapılan çağrıları bile günlüğe kaydedecek aptalca ESC_CODESPAN_OPEN ESC_CODESPAN_CLOSE kadar açabilirsiniz.
